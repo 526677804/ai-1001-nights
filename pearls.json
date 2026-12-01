@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-11-30T12:00:47.671605",
+  "updated_at": "2026-12-01T03:18:44.850255",
   "pearls": [
+    {
+      "title": "Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "source": "Show HN",
+      "summary": "👍 107 points · 💬 44 comments · 讨论: https://news.ycombinator.com/item?id=50704595",
+      "published_at": "2026-11-30T19:18:14Z",
+      "score": 107,
+      "category": "tools",
+      "added_date": "20261201"
+    },
+    {
+      "title": "[Graysons504/liveportrait-webui] LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+      "url": "https://github.com/Graysons504/liveportrait-webui",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 512 stars · 新建于 2026-11-29 · 语言: Python",
+      "published_at": "2026-11-29T23:11:10Z",
+      "score": 101,
+      "category": "tools",
+      "added_date": "20261201"
+    },
+    {
+      "title": "@dr_cintas: RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.  T",
+      "url": "https://x.com/dr_cintas/status/2127413446786343102",
+      "source": "X - @dr_cintas (AI demo 聚合)",
+      "summary": "RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research…",
+      "published_at": "Mon Nov 30 14:44:25 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261201"
+    },
+    {
+      "title": "@_akhaliq: RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.  T",
+      "url": "https://x.com/_akhaliq/status/2127416340218839298",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research…",
+      "published_at": "Mon Nov 30 14:55:55 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261201"
+    },
+    {
+      "title": "@venturetwins: Dario every time someone else ships a SOTA model https://t.co/7krflIVHN5",
+      "url": "https://x.com/venturetwins/status/2127455345190830375",
+      "source": "X - @venturetwins (AI builder)",
+      "summary": "Dario every time someone else ships a SOTA model https://t.co/7krflIVHN5",
+      "published_at": "Mon Nov 30 17:30:55 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261201"
+    },
     {
       "title": "[chunkbuffer/gemma-3-local-ai-win64] Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
       "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
@@ -450,56 +500,6 @@
       "score": 93,
       "category": "tools",
       "added_date": "20261123"
-    },
-    {
-      "title": "Zero C# – C# without a runtime or GC",
-      "url": "https://onurgumus.github.io/zero-csharp/index.html",
-      "source": "Show HN",
-      "summary": "👍 162 points · 💬 112 comments · 讨论: https://news.ycombinator.com/item?id=50590279",
-      "published_at": "2026-11-21T15:39:09Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261122"
-    },
-    {
-      "title": "[EL4CTEO/fast-anything] Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 683 stars · 新建于 2026-11-21 · 语言: Rust",
-      "published_at": "2026-11-21T14:40:27Z",
-      "score": 118,
-      "category": "tools",
-      "added_date": "20261122"
-    },
-    {
-      "title": "@levelsio: He's such an excellent speaker",
-      "url": "https://x.com/levelsio/status/2124243178870255864",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "He's such an excellent speaker",
-      "published_at": "Sat Nov 21 20:46:55 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261122"
-    },
-    {
-      "title": "@levelsio: RT @sui414: idk how to say this but Riemann being solved means the world after today is no longer th",
-      "url": "https://x.com/levelsio/status/2124005535716634768",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @sui414: idk how to say this but Riemann being solved means the world after today is no longer the same world i grew up in. as a math st…",
-      "published_at": "Sat Nov 21 05:02:36 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261122"
-    },
-    {
-      "title": "@levelsio: More likely than permanent underclass is we will all be permanent middle class",
-      "url": "https://x.com/levelsio/status/2124174144812220784",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "More likely than permanent underclass is we will all be permanent middle class",
-      "published_at": "Sat Nov 21 16:12:36 +0000 2026",
-      "score": 99,
-      "category": "community",
-      "added_date": "20261122"
     }
   ]
 }
