@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-01T03:18:44.850255",
+  "updated_at": "2026-12-02T11:25:52.178926",
   "pearls": [
+    {
+      "title": "[sherwinvishesh/clara] Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 663 stars · 新建于 2026-11-26 · 语言: TypeScript",
+      "published_at": "2026-11-26T23:46:06Z",
+      "score": 116,
+      "category": "tools",
+      "added_date": "20261202"
+    },
+    {
+      "title": "[paipiange/uncensored-nsfw-ai-zh] 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 644 stars · 新建于 2026-12-01 · 语言: HTML",
+      "published_at": "2026-12-01T11:45:03Z",
+      "score": 114,
+      "category": "tools",
+      "added_date": "20261202"
+    },
+    {
+      "title": "@dr_cintas: RT @neal_k_patel: We're giving everyone free AI for all of December to celebrate our $5M pre-seed le",
+      "url": "https://x.com/dr_cintas/status/2127766999233138924",
+      "source": "X - @dr_cintas (AI demo 聚合)",
+      "summary": "RT @neal_k_patel: We're giving everyone free AI for all of December to celebrate our $5M pre-seed led by @MenloVentures \n\nEvery ScaleDown C…",
+      "published_at": "Tue Dec 01 14:09:19 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261202"
+    },
+    {
+      "title": "@_akhaliq: RT @trymirai: Meet Mirai, the AI assistant that lives on your Mac.  Since 2024, we've had one ambiti",
+      "url": "https://x.com/_akhaliq/status/2127813308170502557",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @trymirai: Meet Mirai, the AI assistant that lives on your Mac.\n\nSince 2024, we've had one ambition: to make computers intelligent. Inte…",
+      "published_at": "Tue Dec 01 17:13:20 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261202"
+    },
+    {
+      "title": "@_akhaliq: RT @tbenst: Keyboard. Voice. Now, silent speech.   Meet @TacitAI: the speed of voice, the privacy of",
+      "url": "https://x.com/_akhaliq/status/2127780400466739575",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @tbenst: Keyboard. Voice. Now, silent speech. \n\nMeet @TacitAI: the speed of voice, the privacy of typing. Wear our headphones and lip sy…",
+      "published_at": "Tue Dec 01 15:02:34 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261202"
+    },
     {
       "title": "Device, a free open-source DAW for Mac, Windows and Linux",
       "url": "https://devicedaw.github.io/",
@@ -450,56 +500,6 @@
       "score": 96,
       "category": "community",
       "added_date": "20261124"
-    },
-    {
-      "title": "[INK-Q/agy-fast] Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "url": "https://github.com/INK-Q/agy-fast",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 692 stars · 新建于 2026-11-19 · 语言: TypeScript",
-      "published_at": "2026-11-19T04:58:46Z",
-      "score": 119,
-      "category": "tools",
-      "added_date": "20261123"
-    },
-    {
-      "title": "[ThreatDefence/agentic-attack-detections] Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 495 stars · 新建于 2026-11-20 · 语言: Python",
-      "published_at": "2026-11-20T00:06:24Z",
-      "score": 99,
-      "category": "tools",
-      "added_date": "20261123"
-    },
-    {
-      "title": "[w01fb0ss/PiBot] Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-      "url": "https://github.com/w01fb0ss/PiBot",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 469 stars · 新建于 2026-11-21 · 语言: TypeScript",
-      "published_at": "2026-11-21T06:54:24Z",
-      "score": 96,
-      "category": "tools",
-      "added_date": "20261123"
-    },
-    {
-      "title": "@levelsio: He literally just sounds like my group chats with my best friends",
-      "url": "https://x.com/levelsio/status/2124419241252446690",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "He literally just sounds like my group chats with my best friends",
-      "published_at": "Sun Nov 22 08:26:31 +0000 2026",
-      "score": 95,
-      "category": "community",
-      "added_date": "20261123"
-    },
-    {
-      "title": "[Juanlabs1989/descript-pro-win] Descript - AI-powered video and podcast editor for text-based editing, transcription and screen recording on Windows 10/11",
-      "url": "https://github.com/Juanlabs1989/descript-pro-win",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 439 stars · 新建于 2026-11-21 · 语言: N/A",
-      "published_at": "2026-11-21T16:02:55Z",
-      "score": 93,
-      "category": "tools",
-      "added_date": "20261123"
     }
   ]
 }
