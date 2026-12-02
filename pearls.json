@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:25:52.178926",
+  "updated_at": "2026-12-02T12:01:25.941302",
   "pearls": [
     {
       "title": "[sherwinvishesh/clara] Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
@@ -49,6 +49,46 @@
       "published_at": "Tue Dec 01 15:02:34 +0000 2026",
       "score": 100,
       "category": "community",
+      "added_date": "20261202"
+    },
+    {
+      "title": "最近Qwen3.8-Flash-Next 很火， 但很多人可能不知道： 1、它 Attention 部分使用的 GDN 核心递推，是RWKV-7 的弱化版，即广义 Delta Rule 的受约束特例（",
+      "url": "https://m.okjike.com/originalPosts/6b0eb62440ea139aacd24198",
+      "source": "即刻·人工智能讨论组",
+      "summary": "最近Qwen3.8-Flash-Next 很火，但很多人可能不知道：1、它 Attention 部分使用的 GDN 核心递推，是RWKV-7 的弱化版，即广义 Delta Rule 的受约束特例（2024年11月26日）2、它 FFN 部分用的 N-gram Embedding 部分，也在官方技术报告中明确引用了 RWKV DeepEmbed（2025年5月26日）欢迎关注 RWKV 这个原始创新仅用别人1/1000的资源推动了下一代大模型架构的持续演进RWKV.cn",
+      "published_at": "Tue, 01 Dec 2026 11:57:24 GMT",
+      "score": 45,
+      "category": "community",
+      "added_date": "20261202"
+    },
+    {
+      "title": "无题",
+      "url": "https://m.okjike.com/originalPosts/6b0e9973136b2761c6beb3b8",
+      "source": "即刻·人工智能讨论组",
+      "summary": "",
+      "published_at": "Tue, 01 Dec 2026 09:54:59 GMT",
+      "score": 45,
+      "category": "community",
+      "added_date": "20261202"
+    },
+    {
+      "title": "有一说一，虽然闹了那么一出，但是T3 Code我这两天用了一下，还是挺好用的。🥹 原因有几个，首先我电脑上有一大堆不同的Agent Harness，然后经常忘了哪一个套...",
+      "url": "https://m.okjike.com/originalPosts/6b0e70fa320fd7e1b529763b",
+      "source": "即刻·人工智能讨论组",
+      "summary": "有一说一，虽然闹了那么一出，但是T3 Code我这两天用了一下，还是挺好用的。🥹原因有几个，首先我电脑上有一大堆不同的Agent Harness，然后经常忘了哪一个套餐没用完，然后它可以把所有的Agent弄在一起，确保你能把所有的额度用完。然后第二，它可以在一个任务里面方便的切换不同的Agent不同的模型来接替工作。比方说我经常就用Gemini来去找insight，然后让Claude Code去执行，然后让GPT去做审计。第三呢，它还可以支持不同的 agent harness带不同的模型，开不同",
+      "published_at": "Tue, 01 Dec 2026 07:02:18 GMT",
+      "score": 45,
+      "category": "community",
+      "added_date": "20261202"
+    },
+    {
+      "title": "AlgebrixIdentity – Give Every AI Agent Identity, Governance and Mandate",
+      "url": "https://identity.algebrix.co/signup/free",
+      "source": "Show HN",
+      "summary": "👍 1 points · 💬 0 comments · 讨论: https://news.ycombinator.com/item?id=50727898",
+      "published_at": "2026-12-02T11:48:30Z",
+      "score": 1,
+      "category": "tools",
       "added_date": "20261202"
     },
     {
@@ -372,16 +412,6 @@
       "added_date": "20261125"
     },
     {
-      "title": "[Developing-Gamer/agent-sim] iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
-      "url": "https://github.com/Developing-Gamer/agent-sim",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 580 stars · 新建于 2026-11-21 · 语言: Rust",
-      "published_at": "2026-11-21T20:26:12Z",
-      "score": 108,
-      "category": "tools",
-      "added_date": "20261125"
-    },
-    {
       "title": "@xiaohu: 看完这个网站 你会回来转发的：  https://t.co/QQ0sP1uYhl",
       "url": "https://x.com/xiaohu/status/2125153518713741467",
       "source": "X - @xiaohu (中文 AI 造物聚合)",
@@ -468,36 +498,6 @@
       "summary": "There's a certain group of people (many of whom work in HR or journalism) who are unwilling to accept that there are truly special individuals among us.\n\nThey look at people who are changing the cours",
       "published_at": "Mon Nov 23 22:33:19 +0000 2026",
       "score": 100,
-      "category": "community",
-      "added_date": "20261124"
-    },
-    {
-      "title": "@venturetwins: Happy early Thanksgiving, everybody https://t.co/RfYlEiL7Vy",
-      "url": "https://x.com/venturetwins/status/2124902612856365508",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "Happy early Thanksgiving, everybody https://t.co/RfYlEiL7Vy",
-      "published_at": "Mon Nov 23 16:27:16 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261124"
-    },
-    {
-      "title": "@minchoi: RT @minchoi: This is literally my new workflow now:  Realtime Research → Grok Bot Planning &amp; Orc",
-      "url": "https://x.com/minchoi/status/2125186182401184141",
-      "source": "X - @minchoi (AI demo 聚合)",
-      "summary": "RT @minchoi: This is literally my new workflow now:\n\nRealtime Research → Grok Bot\nPlanning &amp; Orchestration → Grok Bot\nDay-to-day Coding/Deb…",
-      "published_at": "Tue Nov 24 11:14:04 +0000 2026",
-      "score": 99,
-      "category": "community",
-      "added_date": "20261124"
-    },
-    {
-      "title": "@venturetwins: RT @danijar: I'm excited to introduce Embo!  We are building the brain for intelligent robots to hel",
-      "url": "https://x.com/venturetwins/status/2124913486568579336",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "RT @danijar: I'm excited to introduce Embo!\n\nWe are building the brain for intelligent robots to help people around the world.\n\nWe believe…",
-      "published_at": "Mon Nov 23 17:10:28 +0000 2026",
-      "score": 96,
       "category": "community",
       "added_date": "20261124"
     }
