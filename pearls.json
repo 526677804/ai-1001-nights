@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-02T12:01:25.941302",
+  "updated_at": "2026-12-03T12:02:25.688917",
   "pearls": [
+    {
+      "title": "Pryzmera – Fast PDF viewer fully rendering on the GPU",
+      "url": "https://pryzmera.com/",
+      "source": "Show HN",
+      "summary": "👍 154 points · 💬 58 comments · 讨论: https://news.ycombinator.com/item?id=50730306",
+      "published_at": "2026-12-02T15:27:15Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261203"
+    },
+    {
+      "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "source": "Show HN",
+      "summary": "👍 149 points · 💬 44 comments · 讨论: https://news.ycombinator.com/item?id=50735795",
+      "published_at": "2026-12-02T20:40:38Z",
+      "score": 149,
+      "category": "tools",
+      "added_date": "20261203"
+    },
+    {
+      "title": "@dotey: RT @garrytan: Asian Americans of NYC need to organize because the same thing that happened to Asian ",
+      "url": "https://x.com/dotey/status/2128317031552364594",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @garrytan: Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa…",
+      "published_at": "Thu Dec 03 02:34:57 +0000 2026",
+      "score": 105,
+      "category": "community",
+      "added_date": "20261203"
+    },
+    {
+      "title": "@xiaohu: 炸裂了  字节跳动刚刚发布了 Seedance Space VR 3D空间模型  可以生成3D可交互的360度环绕世界 https://t.co/d2nmCrw0lh",
+      "url": "https://x.com/xiaohu/status/2128033764140044586",
+      "source": "X - @xiaohu (中文 AI 造物聚合)",
+      "summary": "炸裂了\n\n字节跳动刚刚发布了\nSeedance Space VR 3D空间模型\n\n可以生成3D可交互的360度环绕世界 https://t.co/d2nmCrw0lh",
+      "published_at": "Wed Dec 02 07:49:20 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261203"
+    },
+    {
+      "title": "@dr_cintas: I've been working on Post-Quantum Cryptography for almost 10 years (my PhD dissertation was actually",
+      "url": "https://x.com/dr_cintas/status/2128360832358641836",
+      "source": "X - @dr_cintas (AI demo 聚合)",
+      "summary": "I've been working on Post-Quantum Cryptography for almost 10 years (my PhD dissertation was actually on it).\n\nLet me give you a full breakdown on how we got here:\n\n(before everyone panics)\n\n> 1977: RS",
+      "published_at": "Thu Dec 03 05:29:00 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261203"
+    },
     {
       "title": "[sherwinvishesh/clara] Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "url": "https://github.com/sherwinvishesh/clara",
@@ -448,56 +498,6 @@
       "summary": "RT @aburducky: if you come for the king, you best not miss https://t.co/yb2eV1d5do",
       "published_at": "Mon Nov 23 19:14:35 +0000 2026",
       "score": 105,
-      "category": "community",
-      "added_date": "20261124"
-    },
-    {
-      "title": "@levelsio: RT @TimSweeneyEpic: Anthropic's, and to some extent OpenAI's, bargain proposed to government appears",
-      "url": "https://x.com/levelsio/status/2124993369680261337",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @TimSweeneyEpic: Anthropic's, and to some extent OpenAI's, bargain proposed to government appears to be: grant us monopoly, shut down op…",
-      "published_at": "Mon Nov 23 22:27:54 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261124"
-    },
-    {
-      "title": "@levelsio: RT @balajis: Jensen is restored. Journos are ruined. The coup is defeated. Open source AI is protect",
-      "url": "https://x.com/levelsio/status/2124930863461007789",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @balajis: Jensen is restored.\nJournos are ruined.\nThe coup is defeated.\nOpen source AI is protected.\nAnd the acceleration continues. htt…",
-      "published_at": "Mon Nov 23 18:19:31 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261124"
-    },
-    {
-      "title": "[erkamyaman/safe-anything] Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 489 stars · 新建于 2026-11-22 · 语言: Rust",
-      "published_at": "2026-11-22T16:44:10Z",
-      "score": 98,
-      "category": "tools",
-      "added_date": "20261124"
-    },
-    {
-      "title": "[qianyiai/kurocat] KuroCat — Free open-source desktop typing cat pet & OBS overlay (Bongo Cat alternative, Tauri v2 + Rust + MCP)｜轻量级透明置顶桌面打字小黑猫伴侣（6款猫咪+鲸鱼娘大肥鱼 / 输密码防偷窥 / OBS透明源 / AI捏猫 / Win·Mac·Linux·Android）",
-      "url": "https://github.com/qianyiai/kurocat",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 528 stars · 新建于 2026-11-21 · 语言: TypeScript",
-      "published_at": "2026-11-21T15:49:31Z",
-      "score": 102,
-      "category": "tools",
-      "added_date": "20261124"
-    },
-    {
-      "title": "@venturetwins: There's a certain group of people (many of whom work in HR or journalism) who are unwilling to accep",
-      "url": "https://x.com/venturetwins/status/2124994732002849005",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "There's a certain group of people (many of whom work in HR or journalism) who are unwilling to accept that there are truly special individuals among us.\n\nThey look at people who are changing the cours",
-      "published_at": "Mon Nov 23 22:33:19 +0000 2026",
-      "score": 100,
       "category": "community",
       "added_date": "20261124"
     }
