@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-04T12:00:28.401160",
+  "updated_at": "2026-12-05T12:00:56.789925",
   "pearls": [
+    {
+      "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "source": "Show HN",
+      "summary": "👍 316 points · 💬 137 comments · 讨论: https://news.ycombinator.com/item?id=50762625",
+      "published_at": "2026-12-04T16:03:19Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261205"
+    },
+    {
+      "title": "[sarvarbekabdupattoyev/dictator-win] Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 755 stars · 新建于 2026-12-03 · 语言: Python",
+      "published_at": "2026-12-03T11:33:09Z",
+      "score": 125,
+      "category": "tools",
+      "added_date": "20261205"
+    },
+    {
+      "title": "[rinbayconra1977/mit-institute-free-ai-api] Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 591 stars · 新建于 2026-12-04 · 语言: N/A",
+      "published_at": "2026-12-04T15:01:52Z",
+      "score": 109,
+      "category": "tools",
+      "added_date": "20261205"
+    },
+    {
+      "title": "[okimesem1983/blender-ai-mcp-addon] AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 585 stars · 新建于 2026-12-04 · 语言: N/A",
+      "published_at": "2026-12-04T15:18:15Z",
+      "score": 108,
+      "category": "tools",
+      "added_date": "20261205"
+    },
+    {
+      "title": "@levelsio: Yes this exactly  I feel creating with AI can be kinda like entertainment on crack  You can make wha",
+      "url": "https://x.com/levelsio/status/2128783312680333619",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "Yes this exactly\n\nI feel creating with AI can be kinda like entertainment on crack\n\nYou can make whatever you want and go deep in full AI psychosis with absolutely no limits\n\nYou make something that i",
+      "published_at": "Fri Dec 04 09:27:47 +0000 2026",
+      "score": 96,
+      "category": "community",
+      "added_date": "20261205"
+    },
     {
       "title": "Nixorium – NixOS fleet management, in daily use in my school's labs",
       "url": "https://github.com/giovantenne/nixorium",
@@ -450,56 +500,6 @@
       "score": 100,
       "category": "community",
       "added_date": "20261126"
-    },
-    {
-      "title": "@_akhaliq: RT @ladyxtel: Three days after the Riemann Hypothesis was proved in Lean, our agents had used it to ",
-      "url": "https://x.com/_akhaliq/status/2125588780879134770",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "RT @ladyxtel: Three days after the Riemann Hypothesis was proved in Lean, our agents had used it to prove 17 results.\n\nSix are named conjec…",
-      "published_at": "Wed Nov 25 13:53:51 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261126"
-    },
-    {
-      "title": "@levelsio: RT @CloudflareDev: Email Sending is now available on the Workers Free plan  https://t.co/KbOvasAM6T ",
-      "url": "https://x.com/levelsio/status/2125721197413577079",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @CloudflareDev: Email Sending is now available on the Workers Free plan\n\nhttps://t.co/KbOvasAM6T https://t.co/9cDuJp4ayg",
-      "published_at": "Wed Nov 25 22:40:02 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261126"
-    },
-    {
-      "title": "@dr_cintas: RT @dr_cintas: Gemini 4 Neon best advice for the next 10 years. https://t.co/PuHvoLDhNE",
-      "url": "https://x.com/dr_cintas/status/2125398640357163021",
-      "source": "X - @dr_cintas (AI demo 聚合)",
-      "summary": "RT @dr_cintas: Gemini 4 Neon best advice for the next 10 years. https://t.co/PuHvoLDhNE",
-      "published_at": "Wed Nov 25 01:18:18 +0000 2026",
-      "score": 95,
-      "category": "community",
-      "added_date": "20261126"
-    },
-    {
-      "title": "@dotey: 最新版本  图片来自微博用户 AIEVBFS2018 https://t.co/PH6oQcNmjX",
-      "url": "https://x.com/dotey/status/2125760650697998820",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "最新版本\n\n图片来自微博用户 AIEVBFS2018 https://t.co/PH6oQcNmjX",
-      "published_at": "Thu Nov 26 01:16:48 +0000 2026",
-      "score": 90,
-      "category": "community",
-      "added_date": "20261126"
-    },
-    {
-      "title": "Old Nvidia and ATI tech demos, running again in the browser",
-      "url": "https://gpu-demo-gallery.pages.dev/",
-      "source": "Show HN",
-      "summary": "👍 164 points · 💬 40 comments · 讨论: https://news.ycombinator.com/item?id=50638503",
-      "published_at": "2026-11-25T04:31:48Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261125"
     }
   ]
 }
