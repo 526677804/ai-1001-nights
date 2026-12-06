@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-05T12:00:56.789925",
+  "updated_at": "2026-12-06T12:00:14.981692",
   "pearls": [
+    {
+      "title": "[ibelick/skills] Making things with agents.",
+      "url": "https://github.com/ibelick/skills",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 915 stars · 新建于 2026-11-30 · 语言: Markdown",
+      "published_at": "2026-11-30T08:15:42Z",
+      "score": 141,
+      "category": "tools",
+      "added_date": "20261206"
+    },
+    {
+      "title": "@dotey: RT @jfwong: 5 minute rant on the death of Jacky Jie Cai Liang https://t.co/glair0PYDc",
+      "url": "https://x.com/dotey/status/2129457077865365924",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @jfwong: 5 minute rant on the death of Jacky Jie Cai Liang https://t.co/glair0PYDc",
+      "published_at": "Sun Dec 06 06:05:05 +0000 2026",
+      "score": 105,
+      "category": "community",
+      "added_date": "20261206"
+    },
+    {
+      "title": "@levelsio: RT @KaiLentit: Never forget: The EU is always 4 hours ahead of the US. https://t.co/DQYPm78G1Q",
+      "url": "https://x.com/levelsio/status/2129257937264914483",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @KaiLentit: Never forget: The EU is always 4 hours ahead of the US. https://t.co/DQYPm78G1Q",
+      "published_at": "Sat Dec 05 16:53:46 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261206"
+    },
+    {
+      "title": "@dotey: RT @VesselGhost1984: The Asian American \"elites\" from Princeton and Harvard are hunting Jensen Huang",
+      "url": "https://x.com/dotey/status/2129368468474699855",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @VesselGhost1984: The Asian American \"elites\" from Princeton and Harvard are hunting Jensen Huang. Even past midnight last night, they w…",
+      "published_at": "Sun Dec 06 00:12:59 +0000 2026",
+      "score": 99,
+      "category": "community",
+      "added_date": "20261206"
+    },
+    {
+      "title": "@dotey: RT @yuyy614893671: 今天发生在纽约的：为了Jacky Liang呼吁正义的人们走上街头  大批民众手持美国国旗，为他走过布鲁克林大桥，前往市政厅  他的家人表示，他们不想复仇。他们要",
+      "url": "https://x.com/dotey/status/2129342639971717358",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @yuyy614893671: 今天发生在纽约的：为了Jacky Liang呼吁正义的人们走上街头\n\n大批民众手持美国国旗，为他走过布鲁克林大桥，前往市政厅\n\n他的家人表示，他们不想复仇。他们要的是正义\n\n每个乘坐那趟地铁的人都应该能活着回家 https://t.co/D…",
+      "published_at": "Sat Dec 05 22:30:21 +0000 2026",
+      "score": 94,
+      "category": "community",
+      "added_date": "20261206"
+    },
     {
       "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
@@ -450,56 +500,6 @@
       "score": 150,
       "category": "tools",
       "added_date": "20261127"
-    },
-    {
-      "title": "I wrote an entire Vim manual over 4 years",
-      "url": "http://themouseless.dev/vim/",
-      "source": "Show HN",
-      "summary": "👍 196 points · 💬 60 comments · 讨论: https://news.ycombinator.com/item?id=50655868",
-      "published_at": "2026-11-26T14:44:22Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261127"
-    },
-    {
-      "title": "[nexu-io/opengame] The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "url": "https://github.com/nexu-io/opengame",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1776 stars · 新建于 2026-11-25 · 语言: TypeScript",
-      "published_at": "2026-11-25T10:35:45Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261127"
-    },
-    {
-      "title": "[qianyiai/KuroCat] KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣",
-      "url": "https://github.com/qianyiai/KuroCat",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1675 stars · 新建于 2026-11-21 · 语言: TypeScript",
-      "published_at": "2026-11-21T15:49:31Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261127"
-    },
-    {
-      "title": "Three Linux VMs in a browser tab, each running a different browser",
-      "url": "https://michidk.github.io/sidebyside/",
-      "source": "Show HN",
-      "summary": "👍 145 points · 💬 33 comments · 讨论: https://news.ycombinator.com/item?id=50656036",
-      "published_at": "2026-11-26T15:00:06Z",
-      "score": 145,
-      "category": "tools",
-      "added_date": "20261127"
-    },
-    {
-      "title": "@dr_cintas: RT @ladyxtel: Three days after the Riemann Hypothesis was proved in Lean, our agents had used it to ",
-      "url": "https://x.com/dr_cintas/status/2125598396228546627",
-      "source": "X - @dr_cintas (AI demo 聚合)",
-      "summary": "RT @ladyxtel: Three days after the Riemann Hypothesis was proved in Lean, our agents had used it to prove 17 results.\n\nSix are named conjec…",
-      "published_at": "Wed Nov 25 14:32:04 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261126"
     }
   ]
 }
