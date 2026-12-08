@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:46:38.352662",
+  "updated_at": "2026-12-08T12:00:39.560040",
   "pearls": [
     {
       "title": "I found a dead Microsoft URL on a $3 shirt and registered it",
@@ -49,6 +49,56 @@
       "published_at": "Mon Dec 07 16:42:10 +0000 2026",
       "score": 105,
       "category": "community",
+      "added_date": "20261208"
+    },
+    {
+      "title": "@minchoi: RT @minchoi: AI video models just got 8x fewer steps.  NVIDIA just open-sourced AnyFlow 2.0.  It tur",
+      "url": "https://x.com/minchoi/status/2130261759168561588",
+      "source": "X - @minchoi (AI demo 聚合)",
+      "summary": "RT @minchoi: AI video models just got 8x fewer steps.\n\nNVIDIA just open-sourced AnyFlow 2.0.\n\nIt turns giant video models (up to 33B) into…",
+      "published_at": "Tue Dec 08 11:22:36 +0000 2026",
+      "score": 93,
+      "category": "community",
+      "added_date": "20261208"
+    },
+    {
+      "title": "@dotey: 这类本地知识库检索，推荐使用 Google 的 EmbeddingGemma 2，速度快，支持多模态，资源消耗也不大，普通 Mac 就能跑。  https://t.co/y9gZe8CqQl",
+      "url": "https://x.com/dotey/status/2130185003959021891",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "这类本地知识库检索，推荐使用 Google 的 EmbeddingGemma 2，速度快，支持多模态，资源消耗也不大，普通 Mac 就能跑。\n\nhttps://t.co/y9gZe8CqQl",
+      "published_at": "Tue Dec 08 06:17:36 +0000 2026",
+      "score": 90,
+      "category": "community",
+      "added_date": "20261208"
+    },
+    {
+      "title": "@dotey: RT @mengdi_en: My Downloads folder is full of random files I've saved on the fly: school forms to pr",
+      "url": "https://x.com/dotey/status/2130038327827206483",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @mengdi_en: My Downloads folder is full of random files I've saved on the fly: school forms to print, my son's homework, asset images, s…",
+      "published_at": "Mon Dec 07 20:34:46 +0000 2026",
+      "score": 88,
+      "category": "community",
+      "added_date": "20261208"
+    },
+    {
+      "title": "Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "source": "Show HN",
+      "summary": "👍 68 points · 💬 17 comments · 讨论: https://news.ycombinator.com/item?id=50803342",
+      "published_at": "2026-12-08T01:55:52Z",
+      "score": 68,
+      "category": "tools",
+      "added_date": "20261208"
+    },
+    {
+      "title": "Callhome by Casco",
+      "url": "https://www.producthunt.com/products/callhome-by-casco",
+      "source": "Product Hunt",
+      "summary": "Test webhooks without leaving your coding agent\n          \n          \n            Discussion\n            |\n            Link",
+      "published_at": "2026-12-07T12:25:43-08:00",
+      "score": 65,
+      "category": "tools",
       "added_date": "20261208"
     },
     {
@@ -450,56 +500,6 @@
       "score": 124,
       "category": "tools",
       "added_date": "20261130"
-    },
-    {
-      "title": "[mays69426/oobabooga-webui] Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
-      "url": "https://github.com/mays69426/oobabooga-webui",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 621 stars · 新建于 2026-11-30 · 语言: Python",
-      "published_at": "2026-11-30T03:35:52Z",
-      "score": 112,
-      "category": "tools",
-      "added_date": "20261130"
-    },
-    {
-      "title": "@dotey: RT @bojie_li: 两个月没有更新了，《深入理解 AI Agent》发布 3.0 版本了！  - 重写了各章节的大部分内容，消除了一些 AI 味，把综述式的文风改成了教学式的，更容易理解 - ",
-      "url": "https://x.com/dotey/status/2127240297037894024",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @bojie_li: 两个月没有更新了，《深入理解 AI Agent》发布 3.0 版本了！\n\n- 重写了各章节的大部分内容，消除了一些 AI 味，把综述式的文风改成了教学式的，更容易理解\n- 新增 Jev 类决策模型在事件过滤、工具安全判断、评测 rubric、RAG…",
-      "published_at": "Mon Nov 30 03:16:23 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261130"
-    },
-    {
-      "title": "@levelsio: Here's how Google suspensions should work I think  You do something bad on one product, you get susp",
-      "url": "https://x.com/levelsio/status/2127099729783951839",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "Here's how Google suspensions should work I think\n\nYou do something bad on one product, you get suspended on that product only, and you can appeal\n\nNot a domino effect where your entire account gets w",
-      "published_at": "Sun Nov 29 17:57:49 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261130"
-    },
-    {
-      "title": "@levelsio: RT @beffjezos: Wartime Sergey activated.  It's over for Decels. https://t.co/BgRZfu0fA0",
-      "url": "https://x.com/levelsio/status/2127034867200450603",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @beffjezos: Wartime Sergey activated.\n\nIt's over for Decels. https://t.co/BgRZfu0fA0",
-      "published_at": "Sun Nov 29 13:40:05 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261130"
-    },
-    {
-      "title": "I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "source": "Show HN",
-      "summary": "👍 485 points · 💬 144 comments · 讨论: https://news.ycombinator.com/item?id=50681616",
-      "published_at": "2026-11-28T20:19:37Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261129"
     }
   ]
 }
