@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-07T12:00:35.050257",
+  "updated_at": "2026-12-08T02:46:38.352662",
   "pearls": [
+    {
+      "title": "I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "source": "Show HN",
+      "summary": "👍 153 points · 💬 38 comments · 讨论: https://news.ycombinator.com/item?id=50799160",
+      "published_at": "2026-12-07T19:11:24Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261208"
+    },
+    {
+      "title": "[wrong-nebula/sculta] A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 12856 stars · 新建于 2026-12-02 · 语言: Rust",
+      "published_at": "2026-12-02T18:09:07Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261208"
+    },
+    {
+      "title": "Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "source": "Show HN",
+      "summary": "👍 132 points · 💬 41 comments · 讨论: https://news.ycombinator.com/item?id=50792969",
+      "published_at": "2026-12-07T09:06:16Z",
+      "score": 132,
+      "category": "tools",
+      "added_date": "20261208"
+    },
+    {
+      "title": "[EL4CTEO/rust-blender-mcp] Blender MCP, in Rust. 20x faster tool calls.",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 774 stars · 新建于 2026-12-03 · 语言: Rust",
+      "published_at": "2026-12-03T19:33:16Z",
+      "score": 127,
+      "category": "tools",
+      "added_date": "20261208"
+    },
+    {
+      "title": "@dotey: RT @beiligarden: 在反对亚裔歧视这件事上，韩裔群体觉悟高，必须给他们点赞！ 美国韩裔作家 Euny Hong（洪允熙）曾于2020年在《纽约时报》发表过一篇评论文章： 《为什么我不再告",
+      "url": "https://x.com/dotey/status/2129979792091197727",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @beiligarden: 在反对亚裔歧视这件事上，韩裔群体觉悟高，必须给他们点赞！\n美国韩裔作家 Euny Hong（洪允熙）曾于2020年在《纽约时报》发表过一篇评论文章：\n《为什么我不再告诉别人我不是中国人》(Why I’ve Stopped Telling Peo…",
+      "published_at": "Mon Dec 07 16:42:10 +0000 2026",
+      "score": 105,
+      "category": "community",
+      "added_date": "20261208"
+    },
     {
       "title": "[HKUDS/Game-Anything] Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
@@ -450,56 +500,6 @@
       "score": 150,
       "category": "tools",
       "added_date": "20261129"
-    },
-    {
-      "title": "Luciole Mono – terminal font designed for legibility",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "source": "Show HN",
-      "summary": "👍 175 points · 💬 68 comments · 讨论: https://news.ycombinator.com/item?id=50677091",
-      "published_at": "2026-11-28T12:50:15Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261129"
-    },
-    {
-      "title": "[sol1560/Captae] Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "url": "https://github.com/sol1560/Captae",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 967 stars · 新建于 2026-11-26 · 语言: Rust",
-      "published_at": "2026-11-26T17:28:47Z",
-      "score": 146,
-      "category": "tools",
-      "added_date": "20261129"
-    },
-    {
-      "title": "Archive95, an independent archive of the early web",
-      "url": "https://archive95.net/",
-      "source": "Show HN",
-      "summary": "👍 123 points · 💬 15 comments · 讨论: https://news.ycombinator.com/item?id=50682132",
-      "published_at": "2026-11-28T21:17:51Z",
-      "score": 123,
-      "category": "tools",
-      "added_date": "20261129"
-    },
-    {
-      "title": "@venturetwins: Google DeepMind every December https://t.co/0AgzmbEWJd",
-      "url": "https://x.com/venturetwins/status/2126774494979383339",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "Google DeepMind every December https://t.co/0AgzmbEWJd",
-      "published_at": "Sat Nov 28 20:25:27 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261129"
-    },
-    {
-      "title": "bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "source": "Show HN",
-      "summary": "👍 384 points · 💬 129 comments · 讨论: https://news.ycombinator.com/item?id=50667726",
-      "published_at": "2026-11-27T15:01:50Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261128"
     }
   ]
 }
