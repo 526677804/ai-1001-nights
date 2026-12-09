@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-08T12:00:39.560040",
+  "updated_at": "2026-12-09T12:01:02.702442",
   "pearls": [
+    {
+      "title": "[onuncapca1973/patchmind-free-api-for-blender] Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 713 stars · 新建于 2026-12-07 · 语言: N/A",
+      "published_at": "2026-12-07T11:16:52Z",
+      "score": 121,
+      "category": "tools",
+      "added_date": "20261209"
+    },
+    {
+      "title": "@dr_cintas: RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, b",
+      "url": "https://x.com/dr_cintas/status/2130336448083644916",
+      "source": "X - @dr_cintas (AI demo 聚合)",
+      "summary": "RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an A…",
+      "published_at": "Tue Dec 08 16:19:23 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261209"
+    },
+    {
+      "title": "@_akhaliq: RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, b",
+      "url": "https://x.com/_akhaliq/status/2130350657895072121",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an A…",
+      "published_at": "Tue Dec 08 17:15:51 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261209"
+    },
+    {
+      "title": "@venturetwins: Please listen to this AI avatar trying to pronounce SZA https://t.co/8bv7pQus8A",
+      "url": "https://x.com/venturetwins/status/2130136515263201331",
+      "source": "X - @venturetwins (AI builder)",
+      "summary": "Please listen to this AI avatar trying to pronounce SZA https://t.co/8bv7pQus8A",
+      "published_at": "Tue Dec 08 03:04:55 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261209"
+    },
+    {
+      "title": "@minchoi: RT @minchoi: AI video models just got 8x fewer steps.  NVIDIA just open-sourced AnyFlow 2.0.  It tur",
+      "url": "https://x.com/minchoi/status/2130629819394085355",
+      "source": "X - @minchoi (AI demo 聚合)",
+      "summary": "RT @minchoi: AI video models just got 8x fewer steps.\n\nNVIDIA just open-sourced AnyFlow 2.0.\n\nIt turns giant video models (up to 33B) into…",
+      "published_at": "Wed Dec 09 11:45:08 +0000 2026",
+      "score": 96,
+      "category": "community",
+      "added_date": "20261209"
+    },
     {
       "title": "I found a dead Microsoft URL on a $3 shirt and registered it",
       "url": "https://defyallchallenges.com/",
@@ -450,56 +500,6 @@
       "score": 107,
       "category": "tools",
       "added_date": "20261201"
-    },
-    {
-      "title": "[Graysons504/liveportrait-webui] LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
-      "url": "https://github.com/Graysons504/liveportrait-webui",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 512 stars · 新建于 2026-11-29 · 语言: Python",
-      "published_at": "2026-11-29T23:11:10Z",
-      "score": 101,
-      "category": "tools",
-      "added_date": "20261201"
-    },
-    {
-      "title": "@dr_cintas: RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.  T",
-      "url": "https://x.com/dr_cintas/status/2127413446786343102",
-      "source": "X - @dr_cintas (AI demo 聚合)",
-      "summary": "RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research…",
-      "published_at": "Mon Nov 30 14:44:25 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261201"
-    },
-    {
-      "title": "@_akhaliq: RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.  T",
-      "url": "https://x.com/_akhaliq/status/2127416340218839298",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "RT @laurensdp: Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research…",
-      "published_at": "Mon Nov 30 14:55:55 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261201"
-    },
-    {
-      "title": "@venturetwins: Dario every time someone else ships a SOTA model https://t.co/7krflIVHN5",
-      "url": "https://x.com/venturetwins/status/2127455345190830375",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "Dario every time someone else ships a SOTA model https://t.co/7krflIVHN5",
-      "published_at": "Mon Nov 30 17:30:55 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261201"
-    },
-    {
-      "title": "[chunkbuffer/gemma-3-local-ai-win64] Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
-      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 744 stars · 新建于 2026-11-30 · 语言: Python",
-      "published_at": "2026-11-30T02:41:13Z",
-      "score": 124,
-      "category": "tools",
-      "added_date": "20261130"
     }
   ]
 }
