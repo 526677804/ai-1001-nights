@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:48:47.385316",
+  "updated_at": "2026-12-10T12:00:38.804389",
   "pearls": [
     {
       "title": "@levelsio: RT @paulg: It's usually a mistake to avoid using new technology. But it's not a mistake to avoid let",
@@ -47,6 +47,56 @@
       "source": "X - @venturetwins (AI builder)",
       "summary": "RT @soniajoseph_: I'm excited to announce World Mechanics’ pre-seed funding round of $30M led by @a16z.\n\nWorld Mechanics is building interp…",
       "published_at": "Wed Dec 09 18:26:01 +0000 2026",
+      "score": 87,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@dotey: RT @pengx17: 一张立绘进去，一个会动会说话的 Live2D 出来。  最难的一直是拆层。这次换了做法：先让 Nano Banana 3 把画看懂（泥塑、深度、法线、金属度、部件拆分），再每",
+      "url": "https://x.com/dotey/status/2130884442290073826",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @pengx17: 一张立绘进去，一个会动会说话的 Live2D 出来。\n\n最难的一直是拆层。这次换了做法：先让 Nano Banana 3 把画看懂（泥塑、深度、法线、金属度、部件拆分），再每个部件只拆一次。\n\n同一张图：33 层 → 60 层，不用本地显卡。 http…",
+      "published_at": "Thu Dec 10 04:36:55 +0000 2026",
+      "score": 105,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@dotey: RT @evanpunk2077: 全程口喷，用 Nano Banana 3 轻松给大肥鱼做了套 Live2D  拿我们家 DeepSeek 大肥鱼试着做了一套能互动的 Live2D，全过程没有人工介",
+      "url": "https://x.com/dotey/status/2130884223984861359",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @evanpunk2077: 全程口喷，用 Nano Banana 3 轻松给大肥鱼做了套 Live2D\n\n拿我们家 DeepSeek 大肥鱼试着做了一套能互动的 Live2D，全过程没有人工介入，我没打开过修图软件去抠图补画，也没自己手动绑骨写代码，整个做下来真的轻松太…",
+      "published_at": "Thu Dec 10 04:36:03 +0000 2026",
+      "score": 101,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@levelsio: Canva and Adobe will be Bending Spoons property by 2030",
+      "url": "https://x.com/levelsio/status/2130905144342761584",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "Canva and Adobe will be Bending Spoons property by 2030",
+      "published_at": "Thu Dec 10 05:59:11 +0000 2026",
+      "score": 90,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@dotey: RT @Ronny_MiniMax: 分享一些我对 MiniMax Code 思考的底层逻辑：  1. 我认为 Code 是数字世界的基础，所以 Coding Agent 就是 General Age",
+      "url": "https://x.com/dotey/status/2130897101886214535",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @Ronny_MiniMax: 分享一些我对 MiniMax Code 思考的底层逻辑：\n\n1. 我认为 Code 是数字世界的基础，所以 Coding Agent 就是 General Agent，这也是我坚持产品要叫做 MiniMax Code的原因。\n\n2. Min…",
+      "published_at": "Thu Dec 10 05:27:13 +0000 2026",
+      "score": 89,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@op7418: Midjourney V9 发布，图像细节更丰富，美学也更好了！  这是我的一些测试 https://t.co/nSnuS6j3Xg",
+      "url": "https://x.com/op7418/status/2130863372761764304",
+      "source": "X - @op7418 (中文 AI 造物聚合)",
+      "summary": "Midjourney V9 发布，图像细节更丰富，美学也更好了！\n\n这是我的一些测试 https://t.co/nSnuS6j3Xg",
+      "published_at": "Thu Dec 10 03:13:12 +0000 2026",
       "score": 87,
       "category": "community",
       "added_date": "20261210"
@@ -450,56 +500,6 @@
       "score": 100,
       "category": "community",
       "added_date": "20261203"
-    },
-    {
-      "title": "[sherwinvishesh/clara] Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 663 stars · 新建于 2026-11-26 · 语言: TypeScript",
-      "published_at": "2026-11-26T23:46:06Z",
-      "score": 116,
-      "category": "tools",
-      "added_date": "20261202"
-    },
-    {
-      "title": "[paipiange/uncensored-nsfw-ai-zh] 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 644 stars · 新建于 2026-12-01 · 语言: HTML",
-      "published_at": "2026-12-01T11:45:03Z",
-      "score": 114,
-      "category": "tools",
-      "added_date": "20261202"
-    },
-    {
-      "title": "@dr_cintas: RT @neal_k_patel: We're giving everyone free AI for all of December to celebrate our $5M pre-seed le",
-      "url": "https://x.com/dr_cintas/status/2127766999233138924",
-      "source": "X - @dr_cintas (AI demo 聚合)",
-      "summary": "RT @neal_k_patel: We're giving everyone free AI for all of December to celebrate our $5M pre-seed led by @MenloVentures \n\nEvery ScaleDown C…",
-      "published_at": "Tue Dec 01 14:09:19 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261202"
-    },
-    {
-      "title": "@_akhaliq: RT @trymirai: Meet Mirai, the AI assistant that lives on your Mac.  Since 2024, we've had one ambiti",
-      "url": "https://x.com/_akhaliq/status/2127813308170502557",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "RT @trymirai: Meet Mirai, the AI assistant that lives on your Mac.\n\nSince 2024, we've had one ambition: to make computers intelligent. Inte…",
-      "published_at": "Tue Dec 01 17:13:20 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261202"
-    },
-    {
-      "title": "@_akhaliq: RT @tbenst: Keyboard. Voice. Now, silent speech.   Meet @TacitAI: the speed of voice, the privacy of",
-      "url": "https://x.com/_akhaliq/status/2127780400466739575",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "RT @tbenst: Keyboard. Voice. Now, silent speech. \n\nMeet @TacitAI: the speed of voice, the privacy of typing. Wear our headphones and lip sy…",
-      "published_at": "Tue Dec 01 15:02:34 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261202"
     }
   ]
 }
