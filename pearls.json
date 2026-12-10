@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-09T12:01:02.702442",
+  "updated_at": "2026-12-10T03:48:47.385316",
   "pearls": [
+    {
+      "title": "@levelsio: RT @paulg: It's usually a mistake to avoid using new technology. But it's not a mistake to avoid let",
+      "url": "https://x.com/levelsio/status/2130698072686838246",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @paulg: It's usually a mistake to avoid using new technology. But it's not a mistake to avoid letting AI do your writing for you. That c…",
+      "published_at": "Wed Dec 09 16:16:21 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@venturetwins: RT @bfl_ai: Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality re",
+      "url": "https://x.com/venturetwins/status/2130712898628624640",
+      "source": "X - @venturetwins (AI builder)",
+      "summary": "RT @bfl_ai: Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality reference-to-video generation.\n\nTrained t…",
+      "published_at": "Wed Dec 09 17:15:16 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@dotey: Google AI Ultra 订阅可以在 OpenCode、Amp 等 7 款编程工具里用 Gemini 4 了：单独一份月度额度，不另收费，试点到 2027 年 1 月 9 日  Google 今",
+      "url": "https://x.com/dotey/status/2130804882898837781",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "Google AI Ultra 订阅可以在 OpenCode、Amp 等 7 款编程工具里用 Gemini 4 了：单独一份月度额度，不另收费，试点到 2027 年 1 月 9 日\n\nGoogle 今天开始一个为期 30 天的试点：个人 Google AI Ultra 订阅用户，可以在 Amp、fx（Vercel 出品）、Hermes Agent、omp、OpenClaw、OpenCode、Pi ",
+      "published_at": "Wed Dec 09 23:20:47 +0000 2026",
+      "score": 87,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@levelsio: As a purveyor of AI photos of people from the start in 2022  I can say Nano Banana 3 is a big leap a",
+      "url": "https://x.com/levelsio/status/2130535941236515160",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI ",
+      "published_at": "Wed Dec 09 05:32:06 +0000 2026",
+      "score": 87,
+      "category": "community",
+      "added_date": "20261210"
+    },
+    {
+      "title": "@venturetwins: RT @soniajoseph_: I'm excited to announce World Mechanics’ pre-seed funding round of $30M led by @a1",
+      "url": "https://x.com/venturetwins/status/2130730704216768655",
+      "source": "X - @venturetwins (AI builder)",
+      "summary": "RT @soniajoseph_: I'm excited to announce World Mechanics’ pre-seed funding round of $30M led by @a16z.\n\nWorld Mechanics is building interp…",
+      "published_at": "Wed Dec 09 18:26:01 +0000 2026",
+      "score": 87,
+      "category": "community",
+      "added_date": "20261210"
+    },
     {
       "title": "[onuncapca1973/patchmind-free-api-for-blender] Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
@@ -450,56 +500,6 @@
       "score": 100,
       "category": "community",
       "added_date": "20261202"
-    },
-    {
-      "title": "最近Qwen3.8-Flash-Next 很火， 但很多人可能不知道： 1、它 Attention 部分使用的 GDN 核心递推，是RWKV-7 的弱化版，即广义 Delta Rule 的受约束特例（",
-      "url": "https://m.okjike.com/originalPosts/6b0eb62440ea139aacd24198",
-      "source": "即刻·人工智能讨论组",
-      "summary": "最近Qwen3.8-Flash-Next 很火，但很多人可能不知道：1、它 Attention 部分使用的 GDN 核心递推，是RWKV-7 的弱化版，即广义 Delta Rule 的受约束特例（2024年11月26日）2、它 FFN 部分用的 N-gram Embedding 部分，也在官方技术报告中明确引用了 RWKV DeepEmbed（2025年5月26日）欢迎关注 RWKV 这个原始创新仅用别人1/1000的资源推动了下一代大模型架构的持续演进RWKV.cn",
-      "published_at": "Tue, 01 Dec 2026 11:57:24 GMT",
-      "score": 45,
-      "category": "community",
-      "added_date": "20261202"
-    },
-    {
-      "title": "无题",
-      "url": "https://m.okjike.com/originalPosts/6b0e9973136b2761c6beb3b8",
-      "source": "即刻·人工智能讨论组",
-      "summary": "",
-      "published_at": "Tue, 01 Dec 2026 09:54:59 GMT",
-      "score": 45,
-      "category": "community",
-      "added_date": "20261202"
-    },
-    {
-      "title": "有一说一，虽然闹了那么一出，但是T3 Code我这两天用了一下，还是挺好用的。🥹 原因有几个，首先我电脑上有一大堆不同的Agent Harness，然后经常忘了哪一个套...",
-      "url": "https://m.okjike.com/originalPosts/6b0e70fa320fd7e1b529763b",
-      "source": "即刻·人工智能讨论组",
-      "summary": "有一说一，虽然闹了那么一出，但是T3 Code我这两天用了一下，还是挺好用的。🥹原因有几个，首先我电脑上有一大堆不同的Agent Harness，然后经常忘了哪一个套餐没用完，然后它可以把所有的Agent弄在一起，确保你能把所有的额度用完。然后第二，它可以在一个任务里面方便的切换不同的Agent不同的模型来接替工作。比方说我经常就用Gemini来去找insight，然后让Claude Code去执行，然后让GPT去做审计。第三呢，它还可以支持不同的 agent harness带不同的模型，开不同",
-      "published_at": "Tue, 01 Dec 2026 07:02:18 GMT",
-      "score": 45,
-      "category": "community",
-      "added_date": "20261202"
-    },
-    {
-      "title": "AlgebrixIdentity – Give Every AI Agent Identity, Governance and Mandate",
-      "url": "https://identity.algebrix.co/signup/free",
-      "source": "Show HN",
-      "summary": "👍 1 points · 💬 0 comments · 讨论: https://news.ycombinator.com/item?id=50727898",
-      "published_at": "2026-12-02T11:48:30Z",
-      "score": 1,
-      "category": "tools",
-      "added_date": "20261202"
-    },
-    {
-      "title": "Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "source": "Show HN",
-      "summary": "👍 107 points · 💬 44 comments · 讨论: https://news.ycombinator.com/item?id=50704595",
-      "published_at": "2026-11-30T19:18:14Z",
-      "score": 107,
-      "category": "tools",
-      "added_date": "20261201"
     }
   ]
 }
