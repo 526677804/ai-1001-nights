@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-10T12:00:38.804389",
+  "updated_at": "2026-12-11T06:17:01.596095",
   "pearls": [
+    {
+      "title": "[Covex-Code/covex-neuron] Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 2976 stars · 新建于 2026-12-05 · 语言: Python",
+      "published_at": "2026-12-05T14:06:06Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261211"
+    },
+    {
+      "title": "[51bodila/all-uncensored-ai] Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 2202 stars · 新建于 2026-12-10 · 语言: Python",
+      "published_at": "2026-12-10T16:25:28Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261211"
+    },
+    {
+      "title": "@_akhaliq: RT @weberwongwong: Introducing Ivy, your creative assistant.  Ivy can operate every creative tool on",
+      "url": "https://x.com/_akhaliq/status/2131088669578768718",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @weberwongwong: Introducing Ivy, your creative assistant.\n\nIvy can operate every creative tool on one infinite canvas. https://t.co/3nDZ…",
+      "published_at": "Thu Dec 10 18:08:27 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261211"
+    },
+    {
+      "title": "@_akhaliq: RT @handotdev: A year ago, agents were 12% of traffic to docs on Mintlify. Now, they’re over 80%.  W",
+      "url": "https://x.com/_akhaliq/status/2131073411237458228",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @handotdev: A year ago, agents were 12% of traffic to docs on Mintlify. Now, they’re over 80%.\n\nWe rebuilt Mintlify from the ground up f…",
+      "published_at": "Thu Dec 10 17:07:49 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261211"
+    },
+    {
+      "title": "@levelsio: As someone with 1 million followers I can now finally give advice about how to get 1 million followe",
+      "url": "https://x.com/levelsio/status/2131048571365712022",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet",
+      "published_at": "Thu Dec 10 15:29:07 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261211"
+    },
     {
       "title": "@levelsio: RT @paulg: It's usually a mistake to avoid using new technology. But it's not a mistake to avoid let",
       "url": "https://x.com/levelsio/status/2130698072686838246",
@@ -450,56 +500,6 @@
       "score": 100,
       "category": "community",
       "added_date": "20261204"
-    },
-    {
-      "title": "Pryzmera – Fast PDF viewer fully rendering on the GPU",
-      "url": "https://pryzmera.com/",
-      "source": "Show HN",
-      "summary": "👍 154 points · 💬 58 comments · 讨论: https://news.ycombinator.com/item?id=50730306",
-      "published_at": "2026-12-02T15:27:15Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261203"
-    },
-    {
-      "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
-      "url": "https://guitarist.tools",
-      "source": "Show HN",
-      "summary": "👍 149 points · 💬 44 comments · 讨论: https://news.ycombinator.com/item?id=50735795",
-      "published_at": "2026-12-02T20:40:38Z",
-      "score": 149,
-      "category": "tools",
-      "added_date": "20261203"
-    },
-    {
-      "title": "@dotey: RT @garrytan: Asian Americans of NYC need to organize because the same thing that happened to Asian ",
-      "url": "https://x.com/dotey/status/2128317031552364594",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @garrytan: Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa…",
-      "published_at": "Thu Dec 03 02:34:57 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261203"
-    },
-    {
-      "title": "@xiaohu: 炸裂了  字节跳动刚刚发布了 Seedance Space VR 3D空间模型  可以生成3D可交互的360度环绕世界 https://t.co/d2nmCrw0lh",
-      "url": "https://x.com/xiaohu/status/2128033764140044586",
-      "source": "X - @xiaohu (中文 AI 造物聚合)",
-      "summary": "炸裂了\n\n字节跳动刚刚发布了\nSeedance Space VR 3D空间模型\n\n可以生成3D可交互的360度环绕世界 https://t.co/d2nmCrw0lh",
-      "published_at": "Wed Dec 02 07:49:20 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261203"
-    },
-    {
-      "title": "@dr_cintas: I've been working on Post-Quantum Cryptography for almost 10 years (my PhD dissertation was actually",
-      "url": "https://x.com/dr_cintas/status/2128360832358641836",
-      "source": "X - @dr_cintas (AI demo 聚合)",
-      "summary": "I've been working on Post-Quantum Cryptography for almost 10 years (my PhD dissertation was actually on it).\n\nLet me give you a full breakdown on how we got here:\n\n(before everyone panics)\n\n> 1977: RS",
-      "published_at": "Thu Dec 03 05:29:00 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261203"
     }
   ]
 }
