@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:17:01.596095",
+  "updated_at": "2026-12-11T12:02:09.751291",
   "pearls": [
     {
       "title": "[Covex-Code/covex-neuron] Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
@@ -49,6 +49,56 @@
       "published_at": "Thu Dec 10 15:29:07 +0000 2026",
       "score": 100,
       "category": "community",
+      "added_date": "20261211"
+    },
+    {
+      "title": "[RitOnchain/awesome-free-ai-apis] Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 853 stars · 新建于 2026-12-10 · 语言: Python",
+      "published_at": "2026-12-10T15:21:20Z",
+      "score": 135,
+      "category": "tools",
+      "added_date": "20261211"
+    },
+    {
+      "title": "@levelsio: RT @Eivor_Koy: It’s time for Europeans to recognise that their higher living standards did not stem ",
+      "url": "https://x.com/levelsio/status/2131304018463035655",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @Eivor_Koy: It’s time for Europeans to recognise that their higher living standards did not stem from inherent superiority, but from an…",
+      "published_at": "Fri Dec 11 08:24:10 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261211"
+    },
+    {
+      "title": "@levelsio: I cancelled my $359/year WHOOP subscription  I now use NOOP for free https://t.co/r1jMt3Vg3x with th",
+      "url": "https://x.com/levelsio/status/2131310811645977070",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/r1jMt3Vg3x with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API whi",
+      "published_at": "Fri Dec 11 08:51:09 +0000 2026",
+      "score": 95,
+      "category": "community",
+      "added_date": "20261211"
+    },
+    {
+      "title": "@dr_cintas: RT @berman66: We raised a $90M Series B led by @ICONIQCapital with @KhoslaVentures, @Felicis, and @H",
+      "url": "https://x.com/dr_cintas/status/2131059650111906051",
+      "source": "X - @dr_cintas (AI demo 聚合)",
+      "summary": "RT @berman66: We raised a $90M Series B led by @ICONIQCapital with @KhoslaVentures, @Felicis, and @HeadlineVC\n\nSatya Nadella and Mustafa Su…",
+      "published_at": "Thu Dec 10 16:13:08 +0000 2026",
+      "score": 91,
+      "category": "community",
+      "added_date": "20261211"
+    },
+    {
+      "title": "Underlay, Arch Linux full screen on a Mac without dual booting",
+      "url": "https://seg6.space/underlay/",
+      "source": "Show HN",
+      "summary": "👍 71 points · 💬 37 comments · 讨论: https://news.ycombinator.com/item?id=50848651",
+      "published_at": "2026-12-11T04:39:47Z",
+      "score": 71,
+      "category": "tools",
       "added_date": "20261211"
     },
     {
@@ -450,56 +500,6 @@
       "score": 96,
       "category": "community",
       "added_date": "20261205"
-    },
-    {
-      "title": "Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "url": "https://github.com/giovantenne/nixorium",
-      "source": "Show HN",
-      "summary": "👍 140 points · 💬 52 comments · 讨论: https://news.ycombinator.com/item?id=50746009",
-      "published_at": "2026-12-03T14:15:12Z",
-      "score": 140,
-      "category": "tools",
-      "added_date": "20261204"
-    },
-    {
-      "title": "@dotey: RT @CuiMao: 您好， @SenWarren 奶奶，此片有助于您记住中国有一家伟大的公司叫阿里巴巴 @AlibabaGroup ！ https://t.co/sHWAkLnvY4",
-      "url": "https://x.com/dotey/status/2128690793934418118",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @CuiMao: 您好， @SenWarren 奶奶，此片有助于您记住中国有一家伟大的公司叫阿里巴巴 @AlibabaGroup ！ https://t.co/sHWAkLnvY4",
-      "published_at": "Fri Dec 04 03:20:09 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261204"
-    },
-    {
-      "title": "@minchoi: 3.6 years of AI progress https://t.co/ZV4Em2RPsa",
-      "url": "https://x.com/minchoi/status/2128347172215152763",
-      "source": "X - @minchoi (AI demo 聚合)",
-      "summary": "3.6 years of AI progress https://t.co/ZV4Em2RPsa",
-      "published_at": "Thu Dec 03 04:34:43 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261204"
-    },
-    {
-      "title": "@levelsio: Everyone creates but nobody consumes https://t.co/yV7DnpVvuC",
-      "url": "https://x.com/levelsio/status/2128739070125965727",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "Everyone creates but nobody consumes https://t.co/yV7DnpVvuC",
-      "published_at": "Fri Dec 04 06:31:59 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261204"
-    },
-    {
-      "title": "@levelsio: This guy is so amazing  Like one of the first common sense politicians that actually understands thi",
-      "url": "https://x.com/levelsio/status/2128695348961169558",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "This guy is so amazing\n\nLike one of the first common sense politicians that actually understands things and thinks for himself\n\nHe's completely right here",
-      "published_at": "Fri Dec 04 03:38:15 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261204"
     }
   ]
 }
