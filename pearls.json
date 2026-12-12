@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-11T12:02:09.751291",
+  "updated_at": "2026-12-12T06:15:17.240084",
   "pearls": [
+    {
+      "title": "@dotey: RT @SarahisCensored: MEET ANDRÉ TRENIER: THE ARTIST BEHIND THE BEAUTIFUL MURAL HONORING JACKY LIANG ",
+      "url": "https://x.com/dotey/status/2131515605182259237",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @SarahisCensored: MEET ANDRÉ TRENIER: THE ARTIST BEHIND THE BEAUTIFUL MURAL HONORING JACKY LIANG IN NEW YORK CITY\n\nAndré Trenier is an i…",
+      "published_at": "Fri Dec 11 22:24:56 +0000 2026",
+      "score": 105,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@minchoi: Holy moly... Nano Banana 3 is wild   \"Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:",
+      "url": "https://x.com/minchoi/status/2131246077324005687",
+      "source": "X - @minchoi (AI demo 聚合)",
+      "summary": "Holy moly... Nano Banana 3 is wild \n\n\"Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.\" https://t.co/5IxFyELV5y",
+      "published_at": "Fri Dec 11 04:33:56 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@levelsio: 452 million Europeans spending hours every week separating trash and trying to reduce plastics  4.8 ",
+      "url": "https://x.com/levelsio/status/2131404401730601040",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "452 million Europeans spending hours every week separating trash and trying to reduce plastics\n\n4.8 billion Asians packaging cucumber slices like this\n\n😄 https://t.co/NKCRqgwdnr",
+      "published_at": "Fri Dec 11 15:03:03 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@levelsio: RT @maxniederhofer: I love taking the Eurostar because it carries you across the killing fields of E",
+      "url": "https://x.com/levelsio/status/2131394920825196608",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @maxniederhofer: I love taking the Eurostar because it carries you across the killing fields of Europe, their soil soaked in the blood o…",
+      "published_at": "Fri Dec 11 14:25:23 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@levelsio: We are in the Attention Age  By @nick_alexander   https://t.co/gCWc6wgB7a https://t.co/Znzsg0mQJN",
+      "url": "https://x.com/levelsio/status/2131375307081093519",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "We are in the Attention Age\n\nBy @nick_alexander \n\nhttps://t.co/gCWc6wgB7a https://t.co/Znzsg0mQJN",
+      "published_at": "Fri Dec 11 13:07:26 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261212"
+    },
     {
       "title": "[Covex-Code/covex-neuron] Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
       "url": "https://github.com/Covex-Code/covex-neuron",
@@ -450,56 +500,6 @@
       "score": 94,
       "category": "community",
       "added_date": "20261206"
-    },
-    {
-      "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "source": "Show HN",
-      "summary": "👍 316 points · 💬 137 comments · 讨论: https://news.ycombinator.com/item?id=50762625",
-      "published_at": "2026-12-04T16:03:19Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261205"
-    },
-    {
-      "title": "[sarvarbekabdupattoyev/dictator-win] Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 755 stars · 新建于 2026-12-03 · 语言: Python",
-      "published_at": "2026-12-03T11:33:09Z",
-      "score": 125,
-      "category": "tools",
-      "added_date": "20261205"
-    },
-    {
-      "title": "[rinbayconra1977/mit-institute-free-ai-api] Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 591 stars · 新建于 2026-12-04 · 语言: N/A",
-      "published_at": "2026-12-04T15:01:52Z",
-      "score": 109,
-      "category": "tools",
-      "added_date": "20261205"
-    },
-    {
-      "title": "[okimesem1983/blender-ai-mcp-addon] AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 585 stars · 新建于 2026-12-04 · 语言: N/A",
-      "published_at": "2026-12-04T15:18:15Z",
-      "score": 108,
-      "category": "tools",
-      "added_date": "20261205"
-    },
-    {
-      "title": "@levelsio: Yes this exactly  I feel creating with AI can be kinda like entertainment on crack  You can make wha",
-      "url": "https://x.com/levelsio/status/2128783312680333619",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "Yes this exactly\n\nI feel creating with AI can be kinda like entertainment on crack\n\nYou can make whatever you want and go deep in full AI psychosis with absolutely no limits\n\nYou make something that i",
-      "published_at": "Fri Dec 04 09:27:47 +0000 2026",
-      "score": 96,
-      "category": "community",
-      "added_date": "20261205"
     }
   ]
 }
