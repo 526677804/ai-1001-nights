@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:15:17.240084",
+  "updated_at": "2026-12-12T12:03:28.722310",
   "pearls": [
     {
       "title": "@dotey: RT @SarahisCensored: MEET ANDRÉ TRENIER: THE ARTIST BEHIND THE BEAUTIFUL MURAL HONORING JACKY LIANG ",
@@ -48,6 +48,56 @@
       "summary": "We are in the Attention Age\n\nBy @nick_alexander \n\nhttps://t.co/gCWc6wgB7a https://t.co/Znzsg0mQJN",
       "published_at": "Fri Dec 11 13:07:26 +0000 2026",
       "score": 100,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@_akhaliq: RT @general_compute: today General Compute is launching https://t.co/WsX1NUQmrO: ultrafast inference",
+      "url": "https://x.com/_akhaliq/status/2131439110556680202",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @general_compute: today General Compute is launching https://t.co/WsX1NUQmrO: ultrafast inference for cyber defense, built for red and b…",
+      "published_at": "Fri Dec 11 17:20:58 +0000 2026",
+      "score": 92,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@dotey: 卡兹克的清明上河图提示词值得学习： “使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市",
+      "url": "https://x.com/dotey/status/2131605797725495331",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "卡兹克的清明上河图提示词值得学习：\n“使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市规划、桥梁、船舶、商铺、道路、水系、器物、材料与市井环境，尽可能精确地还原虹桥、汴河、两岸街市、船只和整体城市空间结构。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如开",
+      "published_at": "Sat Dec 12 04:23:20 +0000 2026",
+      "score": 89,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@venturetwins: I have a proposal for Anthropic's new comms strategy https://t.co/ZTxxdd8XhO",
+      "url": "https://x.com/venturetwins/status/2131183888882135433",
+      "source": "X - @venturetwins (AI builder)",
+      "summary": "I have a proposal for Anthropic's new comms strategy https://t.co/ZTxxdd8XhO",
+      "published_at": "Fri Dec 11 00:26:49 +0000 2026",
+      "score": 87,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@xiaohu: GPT6.3 的发布，彻底表明  OpenAI 已经从引领者变为了跟随者  他只能通过与 Claude 对比案例中来体现自己的优势，并没有开创属于自己独有的优势  新模型更像是一个为了追逐对手而进行工",
+      "url": "https://x.com/xiaohu/status/2131599120636969163",
+      "source": "X - @xiaohu (中文 AI 造物聚合)",
+      "summary": "GPT6.3 的发布，彻底表明 \nOpenAI 已经从引领者变为了跟随者\n\n他只能通过与 Claude 对比案例中来体现自己的优势，并没有开创属于自己独有的优势\n\n新模型更像是一个为了追逐对手而进行工程化疯狂改进缝合的产物，而不是模型能力的跃迁…",
+      "published_at": "Sat Dec 12 03:56:48 +0000 2026",
+      "score": 86,
+      "category": "community",
+      "added_date": "20261212"
+    },
+    {
+      "title": "@op7418: GPT-6.3 Astra 的音视频理解能力也相当恐怖！  能将我们疯狂插话和抢话的场景分出 4 条独立的音轨  对音频进行美化、降噪，制作对应的空间立体声，还能分析每个人的情绪 https://t.",
+      "url": "https://x.com/op7418/status/2131659779194180060",
+      "source": "X - @op7418 (中文 AI 造物聚合)",
+      "summary": "GPT-6.3 Astra 的音视频理解能力也相当恐怖！\n\n能将我们疯狂插话和抢话的场景分出 4 条独立的音轨\n\n对音频进行美化、降噪，制作对应的空间立体声，还能分析每个人的情绪 https://t.co/hdA75GAxUb",
+      "published_at": "Sat Dec 12 07:57:50 +0000 2026",
+      "score": 86,
       "category": "community",
       "added_date": "20261212"
     },
@@ -450,56 +500,6 @@
       "score": 100,
       "category": "community",
       "added_date": "20261207"
-    },
-    {
-      "title": "[ibelick/skills] Making things with agents.",
-      "url": "https://github.com/ibelick/skills",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 915 stars · 新建于 2026-11-30 · 语言: Markdown",
-      "published_at": "2026-11-30T08:15:42Z",
-      "score": 141,
-      "category": "tools",
-      "added_date": "20261206"
-    },
-    {
-      "title": "@dotey: RT @jfwong: 5 minute rant on the death of Jacky Jie Cai Liang https://t.co/glair0PYDc",
-      "url": "https://x.com/dotey/status/2129457077865365924",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @jfwong: 5 minute rant on the death of Jacky Jie Cai Liang https://t.co/glair0PYDc",
-      "published_at": "Sun Dec 06 06:05:05 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261206"
-    },
-    {
-      "title": "@levelsio: RT @KaiLentit: Never forget: The EU is always 4 hours ahead of the US. https://t.co/DQYPm78G1Q",
-      "url": "https://x.com/levelsio/status/2129257937264914483",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @KaiLentit: Never forget: The EU is always 4 hours ahead of the US. https://t.co/DQYPm78G1Q",
-      "published_at": "Sat Dec 05 16:53:46 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261206"
-    },
-    {
-      "title": "@dotey: RT @VesselGhost1984: The Asian American \"elites\" from Princeton and Harvard are hunting Jensen Huang",
-      "url": "https://x.com/dotey/status/2129368468474699855",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @VesselGhost1984: The Asian American \"elites\" from Princeton and Harvard are hunting Jensen Huang. Even past midnight last night, they w…",
-      "published_at": "Sun Dec 06 00:12:59 +0000 2026",
-      "score": 99,
-      "category": "community",
-      "added_date": "20261206"
-    },
-    {
-      "title": "@dotey: RT @yuyy614893671: 今天发生在纽约的：为了Jacky Liang呼吁正义的人们走上街头  大批民众手持美国国旗，为他走过布鲁克林大桥，前往市政厅  他的家人表示，他们不想复仇。他们要",
-      "url": "https://x.com/dotey/status/2129342639971717358",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @yuyy614893671: 今天发生在纽约的：为了Jacky Liang呼吁正义的人们走上街头\n\n大批民众手持美国国旗，为他走过布鲁克林大桥，前往市政厅\n\n他的家人表示，他们不想复仇。他们要的是正义\n\n每个乘坐那趟地铁的人都应该能活着回家 https://t.co/D…",
-      "published_at": "Sat Dec 05 22:30:21 +0000 2026",
-      "score": 94,
-      "category": "community",
-      "added_date": "20261206"
     }
   ]
 }
