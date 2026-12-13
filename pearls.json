@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-12T12:03:28.722310",
+  "updated_at": "2026-12-13T04:59:07.764977",
   "pearls": [
+    {
+      "title": "Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "source": "Show HN",
+      "summary": "👍 224 points · 💬 130 comments · 讨论: https://news.ycombinator.com/item?id=50864434",
+      "published_at": "2026-12-12T10:35:10Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261213"
+    },
+    {
+      "title": "[51bodila/awesome-chatgpt-trading] Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 893 stars · 新建于 2026-12-11 · 语言: Python",
+      "published_at": "2026-12-11T21:31:11Z",
+      "score": 139,
+      "category": "tools",
+      "added_date": "20261213"
+    },
+    {
+      "title": "@levelsio: Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane",
+      "url": "https://x.com/levelsio/status/2131645948422238217",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane",
+      "published_at": "Sat Dec 12 07:02:52 +0000 2026",
+      "score": 98,
+      "category": "community",
+      "added_date": "20261213"
+    },
+    {
+      "title": "@levelsio: Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models?",
+      "url": "https://x.com/levelsio/status/2131642097451282885",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models?",
+      "published_at": "Sat Dec 12 06:47:34 +0000 2026",
+      "score": 97,
+      "category": "community",
+      "added_date": "20261213"
+    },
+    {
+      "title": "@xiaohu: RT @Gegam245074: GPT-6.3 Astra: first drawbacks and a comparison with Fable 5.2 / Opus 5.5 / Neon  1",
+      "url": "https://x.com/xiaohu/status/2131924432558190721",
+      "source": "X - @xiaohu (中文 AI 造物聚合)",
+      "summary": "RT @Gegam245074: GPT-6.3 Astra: first drawbacks and a comparison with Fable 5.2 / Opus 5.5 / Neon\n\n1. Code quality still isn’t ideal\nIts te…",
+      "published_at": "Sun Dec 13 01:29:28 +0000 2026",
+      "score": 96,
+      "category": "community",
+      "added_date": "20261213"
+    },
     {
       "title": "@dotey: RT @SarahisCensored: MEET ANDRÉ TRENIER: THE ARTIST BEHIND THE BEAUTIFUL MURAL HONORING JACKY LIANG ",
       "url": "https://x.com/dotey/status/2131515605182259237",
@@ -450,56 +500,6 @@
       "score": 65,
       "category": "tools",
       "added_date": "20261208"
-    },
-    {
-      "title": "[HKUDS/Game-Anything] Game-Anything: Play Games. Learn Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1622 stars · 新建于 2026-12-06 · 语言: JavaScript",
-      "published_at": "2026-12-06T05:12:35Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261207"
-    },
-    {
-      "title": "German Enigma Machine Walkthrough",
-      "url": "https://raemond.com/enigma/",
-      "source": "Show HN",
-      "summary": "👍 146 points · 💬 12 comments · 讨论: https://news.ycombinator.com/item?id=50788058",
-      "published_at": "2026-12-06T21:36:50Z",
-      "score": 146,
-      "category": "tools",
-      "added_date": "20261207"
-    },
-    {
-      "title": "[datawhalechina/how-agentic] 📚 《从零开始设计智能体》",
-      "url": "https://github.com/datawhalechina/how-agentic",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 677 stars · 新建于 2026-12-04 · 语言: Python",
-      "published_at": "2026-12-04T11:00:47Z",
-      "score": 117,
-      "category": "tools",
-      "added_date": "20261207"
-    },
-    {
-      "title": "@dotey: 软件工程里面有两句名言我一直谨记：  1. \"Premature optimization is the root of all evil.\"--Donald Knuth “过早优化是万恶之源”  2",
-      "url": "https://x.com/dotey/status/2129614288151290064",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "软件工程里面有两句名言我一直谨记：\n\n1. \"Premature optimization is the root of all evil.\"--Donald Knuth\n“过早优化是万恶之源”\n\n2. \"Make it work, make it right, make it fast.\" -- Kent Beck\n“先跑起来，然后让它跑对，再跑快”\n\nAI 时代也适用的。",
-      "published_at": "Sun Dec 06 16:29:47 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261207"
-    },
-    {
-      "title": "@levelsio: RT @rayjbjang: just landed in bangkok, and the energy is electric 🇹🇭  going to:   - global coworking",
-      "url": "https://x.com/levelsio/status/2129849634835308636",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @rayjbjang: just landed in bangkok, and the energy is electric 🇹🇭\n\ngoing to: \n\n- global coworking day hosted by @levelsio \n- private din…",
-      "published_at": "Mon Dec 07 08:04:58 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261207"
     }
   ]
 }
