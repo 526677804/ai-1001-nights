@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:59:07.764977",
+  "updated_at": "2026-12-13T12:00:29.434423",
   "pearls": [
     {
       "title": "Building a peer to peer \"internet\"",
@@ -49,6 +49,56 @@
       "published_at": "Sun Dec 13 01:29:28 +0000 2026",
       "score": 96,
       "category": "community",
+      "added_date": "20261213"
+    },
+    {
+      "title": "@levelsio: RT @MSchwaibold: Staying at this cute Airbnb rn and wanted a more interactive way to explore the pro",
+      "url": "https://x.com/levelsio/status/2132016972456227320",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @MSchwaibold: Staying at this cute Airbnb rn and wanted a more interactive way to explore the property.\n\nEnter Astra 6.3. I fed it the p…",
+      "published_at": "Sun Dec 13 07:37:11 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261213"
+    },
+    {
+      "title": "@levelsio: What the",
+      "url": "https://x.com/levelsio/status/2131972972210798980",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "What the",
+      "published_at": "Sun Dec 13 04:42:21 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261213"
+    },
+    {
+      "title": "@op7418: GPT-6.3 Astra 给 Codepilot 新做的官网  他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLI https://t.co/Q9MWGW8Tgy",
+      "url": "https://x.com/op7418/status/2131739152882573441",
+      "source": "X - @op7418 (中文 AI 造物聚合)",
+      "summary": "GPT-6.3 Astra 给 Codepilot 新做的官网\n\n他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLI https://t.co/Q9MWGW8Tgy",
+      "published_at": "Sat Dec 12 13:13:14 +0000 2026",
+      "score": 88,
+      "category": "community",
+      "added_date": "20261213"
+    },
+    {
+      "title": "@levelsio: One of the \"lagging information\" takes is that China is simply the most technologically advanced and",
+      "url": "https://x.com/levelsio/status/2131696120145535356",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "One of the \"lagging information\" takes is that China is simply the most technologically advanced and modern society right now\n\nI've been saying this for a decade already\n\nNow you slowly start seeing n",
+      "published_at": "Sat Dec 12 10:22:14 +0000 2026",
+      "score": 88,
+      "category": "community",
+      "added_date": "20261213"
+    },
+    {
+      "title": "Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞",
+      "url": "https://www.appinn.com/strata-0-2-30/",
+      "source": "小众软件",
+      "summary": "青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 cdn-lfs-cn-1.modelscope.cn，并且多线程下载",
+      "published_at": "Sun, 13 Dec 2026 07:19:24 +0000",
+      "score": 60,
+      "category": "media",
       "added_date": "20261213"
     },
     {
@@ -449,56 +499,6 @@
       "published_at": "Mon Dec 07 16:42:10 +0000 2026",
       "score": 105,
       "category": "community",
-      "added_date": "20261208"
-    },
-    {
-      "title": "@minchoi: RT @minchoi: AI video models just got 8x fewer steps.  NVIDIA just open-sourced AnyFlow 2.0.  It tur",
-      "url": "https://x.com/minchoi/status/2130261759168561588",
-      "source": "X - @minchoi (AI demo 聚合)",
-      "summary": "RT @minchoi: AI video models just got 8x fewer steps.\n\nNVIDIA just open-sourced AnyFlow 2.0.\n\nIt turns giant video models (up to 33B) into…",
-      "published_at": "Tue Dec 08 11:22:36 +0000 2026",
-      "score": 93,
-      "category": "community",
-      "added_date": "20261208"
-    },
-    {
-      "title": "@dotey: 这类本地知识库检索，推荐使用 Google 的 EmbeddingGemma 2，速度快，支持多模态，资源消耗也不大，普通 Mac 就能跑。  https://t.co/y9gZe8CqQl",
-      "url": "https://x.com/dotey/status/2130185003959021891",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "这类本地知识库检索，推荐使用 Google 的 EmbeddingGemma 2，速度快，支持多模态，资源消耗也不大，普通 Mac 就能跑。\n\nhttps://t.co/y9gZe8CqQl",
-      "published_at": "Tue Dec 08 06:17:36 +0000 2026",
-      "score": 90,
-      "category": "community",
-      "added_date": "20261208"
-    },
-    {
-      "title": "@dotey: RT @mengdi_en: My Downloads folder is full of random files I've saved on the fly: school forms to pr",
-      "url": "https://x.com/dotey/status/2130038327827206483",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @mengdi_en: My Downloads folder is full of random files I've saved on the fly: school forms to print, my son's homework, asset images, s…",
-      "published_at": "Mon Dec 07 20:34:46 +0000 2026",
-      "score": 88,
-      "category": "community",
-      "added_date": "20261208"
-    },
-    {
-      "title": "Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-      "url": "https://postbirdapp.com/",
-      "source": "Show HN",
-      "summary": "👍 68 points · 💬 17 comments · 讨论: https://news.ycombinator.com/item?id=50803342",
-      "published_at": "2026-12-08T01:55:52Z",
-      "score": 68,
-      "category": "tools",
-      "added_date": "20261208"
-    },
-    {
-      "title": "Callhome by Casco",
-      "url": "https://www.producthunt.com/products/callhome-by-casco",
-      "source": "Product Hunt",
-      "summary": "Test webhooks without leaving your coding agent\n          \n          \n            Discussion\n            |\n            Link",
-      "published_at": "2026-12-07T12:25:43-08:00",
-      "score": 65,
-      "category": "tools",
       "added_date": "20261208"
     }
   ]
