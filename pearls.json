@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:06:06.448639",
+  "updated_at": "2026-12-14T12:04:31.737028",
   "pearls": [
     {
       "title": "[mikutyan4/P-Accept] Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
@@ -48,6 +48,56 @@
       "summary": "RT @mayukh_panja: berlin gives you the freedom to party in the wildest, most debauched ways known to man with near total impunity\n\nberlin h…",
       "published_at": "Sun Dec 13 16:52:09 +0000 2026",
       "score": 100,
+      "category": "community",
+      "added_date": "20261214"
+    },
+    {
+      "title": "[Exploit-Garbage/Plumb] Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 521 stars · 新建于 2026-12-12 · 语言: Python",
+      "published_at": "2026-12-12T12:06:44Z",
+      "score": 102,
+      "category": "tools",
+      "added_date": "20261214"
+    },
+    {
+      "title": "@dotey: 虽然我不喜欢这种提示方式，但我挺喜欢这视频的。  十分不认同 https://t.co/SBQ8YbDcJq",
+      "url": "https://x.com/dotey/status/2132386315328954427",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "虽然我不喜欢这种提示方式，但我挺喜欢这视频的。\n\n十分不认同 https://t.co/SBQ8YbDcJq",
+      "published_at": "Mon Dec 14 08:04:50 +0000 2026",
+      "score": 86,
+      "category": "community",
+      "added_date": "20261214"
+    },
+    {
+      "title": "@dotey: RT @guyingjie129: 完全不是那么回事儿，冯骥平时 AI 大概用得少，自己位置太高，很多活儿不用自己做。所以对 one-shot prompting 出来的视频震惊瘫坐。  并且，仍然犯",
+      "url": "https://x.com/dotey/status/2132362316427776108",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @guyingjie129: 完全不是那么回事儿，冯骥平时 AI 大概用得少，自己位置太高，很多活儿不用自己做。所以对 one-shot prompting 出来的视频震惊瘫坐。\n\n并且，仍然犯了【AI vs 人】的人机竞争叙事，而不是【AI+你】vs 【AI+其他人】的…",
+      "published_at": "Mon Dec 14 06:29:28 +0000 2026",
+      "score": 86,
+      "category": "community",
+      "added_date": "20261214"
+    },
+    {
+      "title": "@dotey: 主持人：2020 年疫情期间，你离开了 OpenAI，和你妹妹、同事还有朋友一起创办了 Anthropic。这是个重大决定。你为什么这么做？  Dario Amodei：我从没想过要创业，甚至没想过要",
+      "url": "https://x.com/dotey/status/2132354377683771440",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "主持人：2020 年疫情期间，你离开了 OpenAI，和你妹妹、同事还有朋友一起创办了 Anthropic。这是个重大决定。你为什么这么做？\n\nDario Amodei：我从没想过要创业，甚至没想过要带团队。但一路走来，我先去了百度，后来又去了谷歌。\n\n主持人：百度是中国的……\n\nDario Amodei：百度是中国的一家搜索公司。\n\n其实，我做 AI 的第一家公司就是百度。当时斯坦福的吴恩达教授",
+      "published_at": "Mon Dec 14 05:57:55 +0000 2026",
+      "score": 86,
+      "category": "community",
+      "added_date": "20261214"
+    },
+    {
+      "title": "@dotey: 有朋友问我用啥 ADE（Agentic Development Environment），我不用 ADE，真没太有必要。  我用的最多的是 Claude App、Codex App，有时配合 Curs",
+      "url": "https://x.com/dotey/status/2132331712168210781",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "有朋友问我用啥 ADE（Agentic Development Environment），我不用 ADE，真没太有必要。\n\n我用的最多的是 Claude App、Codex App，有时配合 Cursor 和 GitHub Copilot，都是 Desktop App。\n\n简单任务直接用 Opus 5.5，Gemini 4 Neno，这两天也用 GPT 6.3 Astra，刚开始还挺耐用。\n\n复杂",
+      "published_at": "Mon Dec 14 04:27:51 +0000 2026",
+      "score": 86,
       "category": "community",
       "added_date": "20261214"
     },
@@ -450,56 +500,6 @@
       "score": 87,
       "category": "community",
       "added_date": "20261210"
-    },
-    {
-      "title": "[onuncapca1973/patchmind-free-api-for-blender] Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 713 stars · 新建于 2026-12-07 · 语言: N/A",
-      "published_at": "2026-12-07T11:16:52Z",
-      "score": 121,
-      "category": "tools",
-      "added_date": "20261209"
-    },
-    {
-      "title": "@dr_cintas: RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, b",
-      "url": "https://x.com/dr_cintas/status/2130336448083644916",
-      "source": "X - @dr_cintas (AI demo 聚合)",
-      "summary": "RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an A…",
-      "published_at": "Tue Dec 08 16:19:23 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261209"
-    },
-    {
-      "title": "@_akhaliq: RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, b",
-      "url": "https://x.com/_akhaliq/status/2130350657895072121",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "RT @ysu_nlp: We are living in a bizarre reality: frontier models can prove the Riemann Hypothesis, but most companies can’t even trust an A…",
-      "published_at": "Tue Dec 08 17:15:51 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261209"
-    },
-    {
-      "title": "@venturetwins: Please listen to this AI avatar trying to pronounce SZA https://t.co/8bv7pQus8A",
-      "url": "https://x.com/venturetwins/status/2130136515263201331",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "Please listen to this AI avatar trying to pronounce SZA https://t.co/8bv7pQus8A",
-      "published_at": "Tue Dec 08 03:04:55 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261209"
-    },
-    {
-      "title": "@minchoi: RT @minchoi: AI video models just got 8x fewer steps.  NVIDIA just open-sourced AnyFlow 2.0.  It tur",
-      "url": "https://x.com/minchoi/status/2130629819394085355",
-      "source": "X - @minchoi (AI demo 聚合)",
-      "summary": "RT @minchoi: AI video models just got 8x fewer steps.\n\nNVIDIA just open-sourced AnyFlow 2.0.\n\nIt turns giant video models (up to 33B) into…",
-      "published_at": "Wed Dec 09 11:45:08 +0000 2026",
-      "score": 96,
-      "category": "community",
-      "added_date": "20261209"
     }
   ]
 }
