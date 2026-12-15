@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-14T12:04:31.737028",
+  "updated_at": "2026-12-15T10:27:29.103871",
   "pearls": [
+    {
+      "title": "Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Show HN",
+      "summary": "👍 194 points · 💬 21 comments · 讨论: https://news.ycombinator.com/item?id=50893397",
+      "published_at": "2026-12-14T17:25:06Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261215"
+    },
+    {
+      "title": "[xsser/agx] 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "url": "https://github.com/xsser/agx",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 577 stars · 新建于 2026-12-12 · 语言: Python",
+      "published_at": "2026-12-12T09:11:12Z",
+      "score": 107,
+      "category": "tools",
+      "added_date": "20261215"
+    },
+    {
+      "title": "[lmdk321321/AI-API-Gateway-Rankings] AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 576 stars · 新建于 2026-12-11 · 语言: HTML",
+      "published_at": "2026-12-11T07:08:41Z",
+      "score": 107,
+      "category": "tools",
+      "added_date": "20261215"
+    },
+    {
+      "title": "@dotey: RT @garrytan: Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from a",
+      "url": "https://x.com/dotey/status/2132595338901090730",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @garrytan: Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a…",
+      "published_at": "Mon Dec 14 21:55:25 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261215"
+    },
+    {
+      "title": "@levelsio: RT @AdamSinger: \"taste is the moat\" says 10,000 tech nerds who all dress, act, and think the same, h",
+      "url": "https://x.com/levelsio/status/2132716579750285733",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @AdamSinger: \"taste is the moat\" says 10,000 tech nerds who all dress, act, and think the same, have music, media, dinner reservations s…",
+      "published_at": "Tue Dec 15 05:57:11 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261215"
+    },
     {
       "title": "[mikutyan4/P-Accept] Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
       "url": "https://github.com/mikutyan4/P-Accept",
@@ -447,56 +497,6 @@
       "source": "X - @venturetwins (AI builder)",
       "summary": "RT @soniajoseph_: I'm excited to announce World Mechanics’ pre-seed funding round of $30M led by @a16z.\n\nWorld Mechanics is building interp…",
       "published_at": "Wed Dec 09 18:26:01 +0000 2026",
-      "score": 87,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@dotey: RT @pengx17: 一张立绘进去，一个会动会说话的 Live2D 出来。  最难的一直是拆层。这次换了做法：先让 Nano Banana 3 把画看懂（泥塑、深度、法线、金属度、部件拆分），再每",
-      "url": "https://x.com/dotey/status/2130884442290073826",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @pengx17: 一张立绘进去，一个会动会说话的 Live2D 出来。\n\n最难的一直是拆层。这次换了做法：先让 Nano Banana 3 把画看懂（泥塑、深度、法线、金属度、部件拆分），再每个部件只拆一次。\n\n同一张图：33 层 → 60 层，不用本地显卡。 http…",
-      "published_at": "Thu Dec 10 04:36:55 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@dotey: RT @evanpunk2077: 全程口喷，用 Nano Banana 3 轻松给大肥鱼做了套 Live2D  拿我们家 DeepSeek 大肥鱼试着做了一套能互动的 Live2D，全过程没有人工介",
-      "url": "https://x.com/dotey/status/2130884223984861359",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @evanpunk2077: 全程口喷，用 Nano Banana 3 轻松给大肥鱼做了套 Live2D\n\n拿我们家 DeepSeek 大肥鱼试着做了一套能互动的 Live2D，全过程没有人工介入，我没打开过修图软件去抠图补画，也没自己手动绑骨写代码，整个做下来真的轻松太…",
-      "published_at": "Thu Dec 10 04:36:03 +0000 2026",
-      "score": 101,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@levelsio: Canva and Adobe will be Bending Spoons property by 2030",
-      "url": "https://x.com/levelsio/status/2130905144342761584",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "Canva and Adobe will be Bending Spoons property by 2030",
-      "published_at": "Thu Dec 10 05:59:11 +0000 2026",
-      "score": 90,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@dotey: RT @Ronny_MiniMax: 分享一些我对 MiniMax Code 思考的底层逻辑：  1. 我认为 Code 是数字世界的基础，所以 Coding Agent 就是 General Age",
-      "url": "https://x.com/dotey/status/2130897101886214535",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @Ronny_MiniMax: 分享一些我对 MiniMax Code 思考的底层逻辑：\n\n1. 我认为 Code 是数字世界的基础，所以 Coding Agent 就是 General Agent，这也是我坚持产品要叫做 MiniMax Code的原因。\n\n2. Min…",
-      "published_at": "Thu Dec 10 05:27:13 +0000 2026",
-      "score": 89,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@op7418: Midjourney V9 发布，图像细节更丰富，美学也更好了！  这是我的一些测试 https://t.co/nSnuS6j3Xg",
-      "url": "https://x.com/op7418/status/2130863372761764304",
-      "source": "X - @op7418 (中文 AI 造物聚合)",
-      "summary": "Midjourney V9 发布，图像细节更丰富，美学也更好了！\n\n这是我的一些测试 https://t.co/nSnuS6j3Xg",
-      "published_at": "Thu Dec 10 03:13:12 +0000 2026",
       "score": 87,
       "category": "community",
       "added_date": "20261210"
