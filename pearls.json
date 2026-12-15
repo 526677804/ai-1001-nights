@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:27:29.103871",
+  "updated_at": "2026-12-15T12:00:50.198542",
   "pearls": [
     {
       "title": "Grad – open-source post-training stack for developers",
@@ -48,6 +48,56 @@
       "summary": "RT @AdamSinger: \"taste is the moat\" says 10,000 tech nerds who all dress, act, and think the same, have music, media, dinner reservations s…",
       "published_at": "Tue Dec 15 05:57:11 +0000 2026",
       "score": 100,
+      "category": "community",
+      "added_date": "20261215"
+    },
+    {
+      "title": "@dotey: Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活  Google 12 月 14 日发布新版 Ge",
+      "url": "https://x.com/dotey/status/2132541837277598174",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活\n\nGoogle 12 月 14 日发布新版 Gemini agent。Gemini 左侧菜单多了一个“Agent”标签，点进去是一条一直接着聊的长对话：随口问的问题、正在推进的计划、交给它在后台跑的差事，都在这一条对话里。\n\n它每天早上会发一份当天",
+      "published_at": "Mon Dec 14 18:22:49 +0000 2026",
+      "score": 87,
+      "category": "community",
+      "added_date": "20261215"
+    },
+    {
+      "title": "@xiaohu: 我自己开发的打电话控制电脑 运行了三周了  今天被 OpenAI 的Skydive覆盖了🤣 https://t.co/FUr2UC9Ffy",
+      "url": "https://x.com/xiaohu/status/2132702479196541257",
+      "source": "X - @xiaohu (中文 AI 造物聚合)",
+      "summary": "我自己开发的打电话控制电脑\n运行了三周了\n\n今天被 OpenAI 的Skydive覆盖了🤣 https://t.co/FUr2UC9Ffy",
+      "published_at": "Tue Dec 15 05:01:09 +0000 2026",
+      "score": 86,
+      "category": "community",
+      "added_date": "20261215"
+    },
+    {
+      "title": "sky dive 想让人落泪。 这个行业很多事都本该如此，不管是顺着「人机交互」还是「智能演进」方向，它都本该如此发展，因此一年前两年前甚至三年前就能线性预测出...",
+      "url": "https://m.okjike.com/originalPosts/6b20e9dc346b59f6703ef6b0",
+      "source": "即刻·AI探索站",
+      "summary": "sky dive 想让人落泪。这个行业很多事都本该如此，不管是顺着「人机交互」还是「智能演进」方向，它都本该如此发展，因此一年前两年前甚至三年前就能线性预测出会有这么一天。但是，真有人把它做出来的这一刻，还是在不停感慨。今年上半年做 invoko 的时候，我们的 parttime 设计师说，你的理念我听过，一个边听边干边回应的产品，你应该全面研究一个叫 sky 的产品，被 Openai 收了，但是这个公司从产品到营销都是 0.5 乔布斯级别。再次听到 sky 就是今天了。这种「逻辑上一定对」的行",
+      "published_at": "Tue, 15 Dec 2026 07:18:52 GMT",
+      "score": 45,
+      "category": "community",
+      "added_date": "20261215"
+    },
+    {
+      "title": "小宇宙银河计划第二期开启，商业科技赛道的关注点转到「年度 AI 使用心得」。 播客里一线研究员和创业者有非常多前沿探讨，这次借扶持计划良机，在这个年末听听...",
+      "url": "https://m.okjike.com/originalPosts/6b20d4a95001870246ba7d12",
+      "source": "即刻·AI探索站",
+      "summary": "小宇宙银河计划第二期开启，商业科技赛道的关注点转到「年度 AI 使用心得」。播客里一线研究员和创业者有非常多前沿探讨，这次借扶持计划良机，在这个年末听听各行各业的你们到底怎么用 AI。欢迎发布作品参赛 https://h5.xiaoyuzhoufm.com/xyz-activity/yinhejihua",
+      "published_at": "Tue, 15 Dec 2026 05:48:25 GMT",
+      "score": 45,
+      "category": "community",
+      "added_date": "20261215"
+    },
+    {
+      "title": "豆姐感觉是去了趟韩国，看来美和帅还是刚需😏",
+      "url": "https://m.okjike.com/originalPosts/6b20b5eddad3a5d399f9568c",
+      "source": "即刻·AI探索站",
+      "summary": "豆姐感觉是去了趟韩国，看来美和帅还是刚需😏",
+      "published_at": "Tue, 15 Dec 2026 03:37:17 GMT",
+      "score": 45,
       "category": "community",
       "added_date": "20261215"
     },
@@ -450,56 +500,6 @@
       "score": 71,
       "category": "tools",
       "added_date": "20261211"
-    },
-    {
-      "title": "@levelsio: RT @paulg: It's usually a mistake to avoid using new technology. But it's not a mistake to avoid let",
-      "url": "https://x.com/levelsio/status/2130698072686838246",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @paulg: It's usually a mistake to avoid using new technology. But it's not a mistake to avoid letting AI do your writing for you. That c…",
-      "published_at": "Wed Dec 09 16:16:21 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@venturetwins: RT @bfl_ai: Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality re",
-      "url": "https://x.com/venturetwins/status/2130712898628624640",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "RT @bfl_ai: Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality reference-to-video generation.\n\nTrained t…",
-      "published_at": "Wed Dec 09 17:15:16 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@dotey: Google AI Ultra 订阅可以在 OpenCode、Amp 等 7 款编程工具里用 Gemini 4 了：单独一份月度额度，不另收费，试点到 2027 年 1 月 9 日  Google 今",
-      "url": "https://x.com/dotey/status/2130804882898837781",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "Google AI Ultra 订阅可以在 OpenCode、Amp 等 7 款编程工具里用 Gemini 4 了：单独一份月度额度，不另收费，试点到 2027 年 1 月 9 日\n\nGoogle 今天开始一个为期 30 天的试点：个人 Google AI Ultra 订阅用户，可以在 Amp、fx（Vercel 出品）、Hermes Agent、omp、OpenClaw、OpenCode、Pi ",
-      "published_at": "Wed Dec 09 23:20:47 +0000 2026",
-      "score": 87,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@levelsio: As a purveyor of AI photos of people from the start in 2022  I can say Nano Banana 3 is a big leap a",
-      "url": "https://x.com/levelsio/status/2130535941236515160",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "As a purveyor of AI photos of people\nfrom the start in 2022\n\nI can say Nano Banana 3 is a big leap ahead\n\nGPT especially but AI image models in general have this weird noise about them, if you see AI ",
-      "published_at": "Wed Dec 09 05:32:06 +0000 2026",
-      "score": 87,
-      "category": "community",
-      "added_date": "20261210"
-    },
-    {
-      "title": "@venturetwins: RT @soniajoseph_: I'm excited to announce World Mechanics’ pre-seed funding round of $30M led by @a1",
-      "url": "https://x.com/venturetwins/status/2130730704216768655",
-      "source": "X - @venturetwins (AI builder)",
-      "summary": "RT @soniajoseph_: I'm excited to announce World Mechanics’ pre-seed funding round of $30M led by @a16z.\n\nWorld Mechanics is building interp…",
-      "published_at": "Wed Dec 09 18:26:01 +0000 2026",
-      "score": 87,
-      "category": "community",
-      "added_date": "20261210"
     }
   ]
 }
