@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-15T12:00:50.198542",
+  "updated_at": "2026-12-16T06:12:39.049045",
   "pearls": [
+    {
+      "title": "[future-agi/omega] Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 969 stars · 新建于 2026-12-10 · 语言: TypeScript",
+      "published_at": "2026-12-10T07:24:56Z",
+      "score": 146,
+      "category": "tools",
+      "added_date": "20261216"
+    },
+    {
+      "title": "Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "source": "Show HN",
+      "summary": "👍 114 points · 💬 54 comments · 讨论: https://news.ycombinator.com/item?id=50905886",
+      "published_at": "2026-12-15T15:10:39Z",
+      "score": 114,
+      "category": "tools",
+      "added_date": "20261216"
+    },
+    {
+      "title": "@dotey: RT @garrytan: Why did CBS do this?   Our Asian American community doesn’t deserve this.   The victim",
+      "url": "https://x.com/dotey/status/2133023876556734544",
+      "source": "X - @dotey (中文 AI 造物聚合)",
+      "summary": "RT @garrytan: Why did CBS do this? \n\nOur Asian American community doesn’t deserve this. \n\nThe victim’s family doesn’t deserve this.  https:…",
+      "published_at": "Wed Dec 16 02:18:16 +0000 2026",
+      "score": 105,
+      "category": "community",
+      "added_date": "20261216"
+    },
+    {
+      "title": "@levelsio: RT @a16z: X is the only big social app Americans are spending way more time on this year  Time spent",
+      "url": "https://x.com/levelsio/status/2132853152949076291",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @a16z: X is the only big social app Americans are spending way more time on this year\n\nTime spent per user on X is up nearly 40% since J…",
+      "published_at": "Tue Dec 15 14:59:52 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261216"
+    },
+    {
+      "title": "@levelsio: RT @thibault_mthh: I finished my 14-day challenge to prompt a product to life in Shenzhen 🇨🇳 with no",
+      "url": "https://x.com/levelsio/status/2132852744168030452",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @thibault_mthh: I finished my 14-day challenge to prompt a product to life in Shenzhen 🇨🇳 with no hardware skills. \n\nI now have a fully…",
+      "published_at": "Tue Dec 15 14:58:15 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261216"
+    },
     {
       "title": "Grad – open-source post-training stack for developers",
       "url": "https://github.com/gradiated/grad",
@@ -449,56 +499,6 @@
       "published_at": "Thu Dec 10 15:29:07 +0000 2026",
       "score": 100,
       "category": "community",
-      "added_date": "20261211"
-    },
-    {
-      "title": "[RitOnchain/awesome-free-ai-apis] Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 853 stars · 新建于 2026-12-10 · 语言: Python",
-      "published_at": "2026-12-10T15:21:20Z",
-      "score": 135,
-      "category": "tools",
-      "added_date": "20261211"
-    },
-    {
-      "title": "@levelsio: RT @Eivor_Koy: It’s time for Europeans to recognise that their higher living standards did not stem ",
-      "url": "https://x.com/levelsio/status/2131304018463035655",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @Eivor_Koy: It’s time for Europeans to recognise that their higher living standards did not stem from inherent superiority, but from an…",
-      "published_at": "Fri Dec 11 08:24:10 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261211"
-    },
-    {
-      "title": "@levelsio: I cancelled my $359/year WHOOP subscription  I now use NOOP for free https://t.co/r1jMt3Vg3x with th",
-      "url": "https://x.com/levelsio/status/2131310811645977070",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "I cancelled my $359/year WHOOP subscription\n\nI now use NOOP for free https://t.co/r1jMt3Vg3x with the same band\n\nIt's great because it gives you access to ALL its metrics, instead of the WHOOP API whi",
-      "published_at": "Fri Dec 11 08:51:09 +0000 2026",
-      "score": 95,
-      "category": "community",
-      "added_date": "20261211"
-    },
-    {
-      "title": "@dr_cintas: RT @berman66: We raised a $90M Series B led by @ICONIQCapital with @KhoslaVentures, @Felicis, and @H",
-      "url": "https://x.com/dr_cintas/status/2131059650111906051",
-      "source": "X - @dr_cintas (AI demo 聚合)",
-      "summary": "RT @berman66: We raised a $90M Series B led by @ICONIQCapital with @KhoslaVentures, @Felicis, and @HeadlineVC\n\nSatya Nadella and Mustafa Su…",
-      "published_at": "Thu Dec 10 16:13:08 +0000 2026",
-      "score": 91,
-      "category": "community",
-      "added_date": "20261211"
-    },
-    {
-      "title": "Underlay, Arch Linux full screen on a Mac without dual booting",
-      "url": "https://seg6.space/underlay/",
-      "source": "Show HN",
-      "summary": "👍 71 points · 💬 37 comments · 讨论: https://news.ycombinator.com/item?id=50848651",
-      "published_at": "2026-12-11T04:39:47Z",
-      "score": 71,
-      "category": "tools",
       "added_date": "20261211"
     }
   ]
