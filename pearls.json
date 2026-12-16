@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:12:39.049045",
+  "updated_at": "2026-12-16T12:01:52.956516",
   "pearls": [
     {
       "title": "[future-agi/omega] Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
@@ -49,6 +49,56 @@
       "published_at": "Tue Dec 15 14:58:15 +0000 2026",
       "score": 100,
       "category": "community",
+      "added_date": "20261216"
+    },
+    {
+      "title": "@levelsio: RT @m_goes_distance: ideal life in 2032:  - you don't have a job - you never commute - cancer is a s",
+      "url": "https://x.com/levelsio/status/2133096388322046372",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @m_goes_distance: ideal life in 2032:\n\n- you don't have a job\n- you never commute\n- cancer is a skill issue\n- you get younger on paper e…",
+      "published_at": "Wed Dec 16 07:06:24 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261216"
+    },
+    {
+      "title": "@xiaohu: Seedance 2.6 发布  看看效果⬇️ https://t.co/ITs0VNzX5j",
+      "url": "https://x.com/xiaohu/status/2133054023091757178",
+      "source": "X - @xiaohu (中文 AI 造物聚合)",
+      "summary": "Seedance 2.6 发布\n\n看看效果⬇️ https://t.co/ITs0VNzX5j",
+      "published_at": "Wed Dec 16 04:18:03 +0000 2026",
+      "score": 99,
+      "category": "community",
+      "added_date": "20261216"
+    },
+    {
+      "title": "@_akhaliq: RT @coderabbitai: A package you trust can ship malware in a new release.  Supply Chain Protection, n",
+      "url": "https://x.com/_akhaliq/status/2132850866814325193",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @coderabbitai: A package you trust can ship malware in a new release.\n\nSupply Chain Protection, now in CodeRabbit Secure:\n\n• Finds which…",
+      "published_at": "Tue Dec 15 14:50:47 +0000 2026",
+      "score": 90,
+      "category": "community",
+      "added_date": "20261216"
+    },
+    {
+      "title": "Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "source": "Show HN",
+      "summary": "👍 68 points · 💬 15 comments · 讨论: https://news.ycombinator.com/item?id=50914988",
+      "published_at": "2026-12-16T04:43:43Z",
+      "score": 68,
+      "category": "tools",
+      "added_date": "20261216"
+    },
+    {
+      "title": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "source": "Product Hunt",
+      "summary": "The platform for real-time conversational agents\n          \n          \n            Discussion\n            |\n            Link",
+      "published_at": "2026-12-14T22:21:12-08:00",
+      "score": 65,
+      "category": "tools",
       "added_date": "20261216"
     },
     {
@@ -450,56 +500,6 @@
       "score": 86,
       "category": "community",
       "added_date": "20261212"
-    },
-    {
-      "title": "[Covex-Code/covex-neuron] Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 2976 stars · 新建于 2026-12-05 · 语言: Python",
-      "published_at": "2026-12-05T14:06:06Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261211"
-    },
-    {
-      "title": "[51bodila/all-uncensored-ai] Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 2202 stars · 新建于 2026-12-10 · 语言: Python",
-      "published_at": "2026-12-10T16:25:28Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261211"
-    },
-    {
-      "title": "@_akhaliq: RT @weberwongwong: Introducing Ivy, your creative assistant.  Ivy can operate every creative tool on",
-      "url": "https://x.com/_akhaliq/status/2131088669578768718",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "RT @weberwongwong: Introducing Ivy, your creative assistant.\n\nIvy can operate every creative tool on one infinite canvas. https://t.co/3nDZ…",
-      "published_at": "Thu Dec 10 18:08:27 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261211"
-    },
-    {
-      "title": "@_akhaliq: RT @handotdev: A year ago, agents were 12% of traffic to docs on Mintlify. Now, they’re over 80%.  W",
-      "url": "https://x.com/_akhaliq/status/2131073411237458228",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "RT @handotdev: A year ago, agents were 12% of traffic to docs on Mintlify. Now, they’re over 80%.\n\nWe rebuilt Mintlify from the ground up f…",
-      "published_at": "Thu Dec 10 17:07:49 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261211"
-    },
-    {
-      "title": "@levelsio: As someone with 1 million followers I can now finally give advice about how to get 1 million followe",
-      "url": "https://x.com/levelsio/status/2131048571365712022",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "As someone with 1 million followers I can now finally give advice about how to get 1 million followers\n\nSo I think you should post your radical honest opinion without filter, like you do when you meet",
-      "published_at": "Thu Dec 10 15:29:07 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261211"
     }
   ]
 }
