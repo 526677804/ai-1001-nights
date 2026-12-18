@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-17T12:01:11.111015",
+  "updated_at": "2026-12-18T12:00:24.888669",
   "pearls": [
+    {
+      "title": "[xzx34/PaperDraw] PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 804 stars · 新建于 2026-12-16 · 语言: Python",
+      "published_at": "2026-12-16T21:50:17Z",
+      "score": 130,
+      "category": "tools",
+      "added_date": "20261218"
+    },
+    {
+      "title": "[flowith-ai/awesome-gpt-6.3-astra] 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 704 stars · 新建于 2026-12-12 · 语言: JavaScript",
+      "published_at": "2026-12-12T02:31:50Z",
+      "score": 120,
+      "category": "tools",
+      "added_date": "20261218"
+    },
+    {
+      "title": "@_akhaliq: RT @danielsaks: You're paying LLMs to retype data already in your documents.  Today Landbase is laun",
+      "url": "https://x.com/_akhaliq/status/2133636578627186757",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @danielsaks: You're paying LLMs to retype data already in your documents.\n\nToday Landbase is launching Landmark, the first System One mo…",
+      "published_at": "Thu Dec 17 18:52:56 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261218"
+    },
+    {
+      "title": "@_akhaliq: RT @OpenRouter: You all built some incredible things with OpenRouter this year.  Together, you sent ",
+      "url": "https://x.com/_akhaliq/status/2133596062145536142",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "RT @OpenRouter: You all built some incredible things with OpenRouter this year.\n\nTogether, you sent 3.2 quadrillion tokens across 956 model…",
+      "published_at": "Thu Dec 17 16:11:56 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261218"
+    },
+    {
+      "title": "@levelsio: RT @theonlyposted: Bro is working with Codex and Claude clankers from his GTA 6 phone mod 😂 https://",
+      "url": "https://x.com/levelsio/status/2133845661988872596",
+      "source": "X - @levelsio (AI builder)",
+      "summary": "RT @theonlyposted: Bro is working with Codex and Claude clankers from his GTA 6 phone mod 😂 https://t.co/7YO2NIicRX",
+      "published_at": "Fri Dec 18 08:43:45 +0000 2026",
+      "score": 100,
+      "category": "community",
+      "added_date": "20261218"
+    },
     {
       "title": "[SirilLM/siri-llm] Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "url": "https://github.com/SirilLM/siri-llm",
@@ -450,56 +500,6 @@
       "score": 60,
       "category": "media",
       "added_date": "20261213"
-    },
-    {
-      "title": "@dotey: RT @SarahisCensored: MEET ANDRÉ TRENIER: THE ARTIST BEHIND THE BEAUTIFUL MURAL HONORING JACKY LIANG ",
-      "url": "https://x.com/dotey/status/2131515605182259237",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @SarahisCensored: MEET ANDRÉ TRENIER: THE ARTIST BEHIND THE BEAUTIFUL MURAL HONORING JACKY LIANG IN NEW YORK CITY\n\nAndré Trenier is an i…",
-      "published_at": "Fri Dec 11 22:24:56 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261212"
-    },
-    {
-      "title": "@minchoi: Holy moly... Nano Banana 3 is wild   \"Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:",
-      "url": "https://x.com/minchoi/status/2131246077324005687",
-      "source": "X - @minchoi (AI demo 聚合)",
-      "summary": "Holy moly... Nano Banana 3 is wild \n\n\"Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.\" https://t.co/5IxFyELV5y",
-      "published_at": "Fri Dec 11 04:33:56 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261212"
-    },
-    {
-      "title": "@levelsio: 452 million Europeans spending hours every week separating trash and trying to reduce plastics  4.8 ",
-      "url": "https://x.com/levelsio/status/2131404401730601040",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "452 million Europeans spending hours every week separating trash and trying to reduce plastics\n\n4.8 billion Asians packaging cucumber slices like this\n\n😄 https://t.co/NKCRqgwdnr",
-      "published_at": "Fri Dec 11 15:03:03 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261212"
-    },
-    {
-      "title": "@levelsio: RT @maxniederhofer: I love taking the Eurostar because it carries you across the killing fields of E",
-      "url": "https://x.com/levelsio/status/2131394920825196608",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @maxniederhofer: I love taking the Eurostar because it carries you across the killing fields of Europe, their soil soaked in the blood o…",
-      "published_at": "Fri Dec 11 14:25:23 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261212"
-    },
-    {
-      "title": "@levelsio: We are in the Attention Age  By @nick_alexander   https://t.co/gCWc6wgB7a https://t.co/Znzsg0mQJN",
-      "url": "https://x.com/levelsio/status/2131375307081093519",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "We are in the Attention Age\n\nBy @nick_alexander \n\nhttps://t.co/gCWc6wgB7a https://t.co/Znzsg0mQJN",
-      "published_at": "Fri Dec 11 13:07:26 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261212"
     }
   ]
 }
