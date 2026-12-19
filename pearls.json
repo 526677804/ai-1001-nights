@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-18T12:00:24.888669",
+  "updated_at": "2026-12-19T12:01:08.808644",
   "pearls": [
+    {
+      "title": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "Show HN",
+      "summary": "👍 318 points · 💬 100 comments · 讨论: https://news.ycombinator.com/item?id=50956530",
+      "published_at": "2026-12-18T19:57:18Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261219"
+    },
+    {
+      "title": "[stefaniaeth2/uncensored-ai-photo-video-generator] Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 1277 stars · 新建于 2026-12-18 · 语言: N/A",
+      "published_at": "2026-12-18T16:12:00Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261219"
+    },
+    {
+      "title": "[IA-pour-adultes/ai-best-video-tool] Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 997 stars · 新建于 2026-12-14 · 语言: N/A",
+      "published_at": "2026-12-14T07:54:36Z",
+      "score": 149,
+      "category": "tools",
+      "added_date": "20261219"
+    },
+    {
+      "title": "[huizhi-ai/AI-IAM] Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 809 stars · 新建于 2026-12-16 · 语言: Java",
+      "published_at": "2026-12-16T08:59:17Z",
+      "score": 130,
+      "category": "tools",
+      "added_date": "20261219"
+    },
+    {
+      "title": "[xuliang2024/lowb] AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "url": "https://github.com/xuliang2024/lowb",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 670 stars · 新建于 2026-12-16 · 语言: TypeScript",
+      "published_at": "2026-12-16T14:46:24Z",
+      "score": 117,
+      "category": "tools",
+      "added_date": "20261219"
+    },
     {
       "title": "[xzx34/PaperDraw] PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "url": "https://github.com/xzx34/PaperDraw",
@@ -449,56 +499,6 @@
       "published_at": "Sun Dec 13 01:29:28 +0000 2026",
       "score": 96,
       "category": "community",
-      "added_date": "20261213"
-    },
-    {
-      "title": "@levelsio: RT @MSchwaibold: Staying at this cute Airbnb rn and wanted a more interactive way to explore the pro",
-      "url": "https://x.com/levelsio/status/2132016972456227320",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @MSchwaibold: Staying at this cute Airbnb rn and wanted a more interactive way to explore the property.\n\nEnter Astra 6.3. I fed it the p…",
-      "published_at": "Sun Dec 13 07:37:11 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261213"
-    },
-    {
-      "title": "@levelsio: What the",
-      "url": "https://x.com/levelsio/status/2131972972210798980",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "What the",
-      "published_at": "Sun Dec 13 04:42:21 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261213"
-    },
-    {
-      "title": "@op7418: GPT-6.3 Astra 给 Codepilot 新做的官网  他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLI https://t.co/Q9MWGW8Tgy",
-      "url": "https://x.com/op7418/status/2131739152882573441",
-      "source": "X - @op7418 (中文 AI 造物聚合)",
-      "summary": "GPT-6.3 Astra 给 Codepilot 新做的官网\n\n他读取了我的代码库获取的信息，我让他随便调用 Tripo CLI 和即梦 CLI https://t.co/Q9MWGW8Tgy",
-      "published_at": "Sat Dec 12 13:13:14 +0000 2026",
-      "score": 88,
-      "category": "community",
-      "added_date": "20261213"
-    },
-    {
-      "title": "@levelsio: One of the \"lagging information\" takes is that China is simply the most technologically advanced and",
-      "url": "https://x.com/levelsio/status/2131696120145535356",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "One of the \"lagging information\" takes is that China is simply the most technologically advanced and modern society right now\n\nI've been saying this for a decade already\n\nNow you slowly start seeing n",
-      "published_at": "Sat Dec 12 10:22:14 +0000 2026",
-      "score": 88,
-      "category": "community",
-      "added_date": "20261213"
-    },
-    {
-      "title": "Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞",
-      "url": "https://www.appinn.com/strata-0-2-30/",
-      "source": "小众软件",
-      "summary": "青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 cdn-lfs-cn-1.modelscope.cn，并且多线程下载",
-      "published_at": "Sun, 13 Dec 2026 07:19:24 +0000",
-      "score": 60,
-      "category": "media",
       "added_date": "20261213"
     }
   ]
