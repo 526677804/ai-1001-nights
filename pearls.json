@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-19T12:01:08.808644",
+  "updated_at": "2026-12-20T12:00:42.029990",
   "pearls": [
+    {
+      "title": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "source": "Show HN",
+      "summary": "👍 105 points · 💬 31 comments · 讨论: https://news.ycombinator.com/item?id=50972864",
+      "published_at": "2026-12-20T02:43:03Z",
+      "score": 105,
+      "category": "tools",
+      "added_date": "20261220"
+    },
+    {
+      "title": "@minchoi: RT by @minchoi: ChatGPT answers are turning into live mini-apps built on the spot, and OpenAI just r",
+      "url": "https://x.com/minchoi/status/2134318362029076873",
+      "source": "X - @minchoi (AI demo 聚合)",
+      "summary": "ChatGPT answers are turning into live mini-apps built on the spot, and OpenAI just revealed how it built, red-teamed, and optimized the whole stack with AI.\n\nIt's called \"Intelligent UI,\" and it's one",
+      "published_at": "Sat, 19 Dec 2026 16:02:05 GMT",
+      "score": 80,
+      "category": "community",
+      "added_date": "20261220"
+    },
+    {
+      "title": "@minchoi: RT by @minchoi: Point your phone at the problem and ChatGPT talks you through it while it watches. 👀",
+      "url": "https://x.com/minchoi/status/2134144407817314610",
+      "source": "X - @minchoi (AI demo 聚合)",
+      "summary": "Point your phone at the problem and ChatGPT talks you through it while it watches. 👀\n\nOpenAI just rolled out GPT-Live-1.2, a full-duplex model that listens, speaks, and sees all at the same time.\n\nIn ",
+      "published_at": "Sat, 19 Dec 2026 04:30:51 GMT",
+      "score": 80,
+      "category": "community",
+      "added_date": "20261220"
+    },
+    {
+      "title": "@_akhaliq: RT by @_akhaliq: Meta just released GSLM2 on Hugging Face A multi-stream spoken language model that ",
+      "url": "https://x.com/HuggingPapers/status/2134288684186755463",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "Meta just released GSLM2 on Hugging Face\n\nA multi-stream spoken language model that learns linguistic structure directly from speech, narrowing the gap to text-based LMs.",
+      "published_at": "Sat, 19 Dec 2026 14:04:10 GMT",
+      "score": 80,
+      "category": "community",
+      "added_date": "20261220"
+    },
+    {
+      "title": "@_akhaliq: RT by @_akhaliq: Can AI agents take raw footage and a brief, and deliver a finished cut? We tested 1",
+      "url": "https://x.com/EinsiaAI/status/2134295186049990940",
+      "source": "X - @_akhaliq (AI demo 聚合)",
+      "summary": "Can AI agents take raw footage and a brief, and deliver a finished cut?\n\nWe tested 13 frontier agents on 225 real editing tasks. Manus 2.0 ranks #1 at 56.82. None reaches 60/100.\n\nIntroducing Frontier",
+      "published_at": "Sat, 19 Dec 2026 14:30:00 GMT",
+      "score": 80,
+      "category": "community",
+      "added_date": "20261220"
+    },
     {
       "title": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
@@ -450,56 +500,6 @@
       "score": 86,
       "category": "community",
       "added_date": "20261214"
-    },
-    {
-      "title": "Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "source": "Show HN",
-      "summary": "👍 224 points · 💬 130 comments · 讨论: https://news.ycombinator.com/item?id=50864434",
-      "published_at": "2026-12-12T10:35:10Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261213"
-    },
-    {
-      "title": "[51bodila/awesome-chatgpt-trading] Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 893 stars · 新建于 2026-12-11 · 语言: Python",
-      "published_at": "2026-12-11T21:31:11Z",
-      "score": 139,
-      "category": "tools",
-      "added_date": "20261213"
-    },
-    {
-      "title": "@levelsio: Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane",
-      "url": "https://x.com/levelsio/status/2131645948422238217",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane",
-      "published_at": "Sat Dec 12 07:02:52 +0000 2026",
-      "score": 98,
-      "category": "community",
-      "added_date": "20261213"
-    },
-    {
-      "title": "@levelsio: Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models?",
-      "url": "https://x.com/levelsio/status/2131642097451282885",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "Am I being trolled or how is Astra 6.3 producing videos? Is it generating with video models?",
-      "published_at": "Sat Dec 12 06:47:34 +0000 2026",
-      "score": 97,
-      "category": "community",
-      "added_date": "20261213"
-    },
-    {
-      "title": "@xiaohu: RT @Gegam245074: GPT-6.3 Astra: first drawbacks and a comparison with Fable 5.2 / Opus 5.5 / Neon  1",
-      "url": "https://x.com/xiaohu/status/2131924432558190721",
-      "source": "X - @xiaohu (中文 AI 造物聚合)",
-      "summary": "RT @Gegam245074: GPT-6.3 Astra: first drawbacks and a comparison with Fable 5.2 / Opus 5.5 / Neon\n\n1. Code quality still isn’t ideal\nIts te…",
-      "published_at": "Sun Dec 13 01:29:28 +0000 2026",
-      "score": 96,
-      "category": "community",
-      "added_date": "20261213"
     }
   ]
 }
