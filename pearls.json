@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-21T12:01:35.238791",
+  "updated_at": "2026-12-22T12:00:58.260241",
   "pearls": [
+    {
+      "title": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "source": "Show HN",
+      "summary": "👍 179 points · 💬 39 comments · 讨论: https://news.ycombinator.com/item?id=51000025",
+      "published_at": "2026-12-22T00:48:53Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261222"
+    },
+    {
+      "title": "[Sudhendra/pretrain-index] Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 1706 stars · 新建于 2026-12-19 · 语言: TypeScript",
+      "published_at": "2026-12-19T21:14:14Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261222"
+    },
+    {
+      "title": "[yushu-ing/MacOverseas] 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 1353 stars · 新建于 2026-12-16 · 语言: Swift",
+      "published_at": "2026-12-16T07:40:07Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261222"
+    },
+    {
+      "title": "Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "source": "Show HN",
+      "summary": "👍 90 points · 💬 8 comments · 讨论: https://news.ycombinator.com/item?id=51001491",
+      "published_at": "2026-12-22T03:39:25Z",
+      "score": 90,
+      "category": "tools",
+      "added_date": "20261222"
+    },
+    {
+      "title": "T3 Air",
+      "url": "https://www.producthunt.com/products/t3-air",
+      "source": "Product Hunt",
+      "summary": "Free cloud agents for T3 Code\n          \n          \n            Discussion\n            |\n            Link",
+      "published_at": "2026-12-21T05:17:55-08:00",
+      "score": 65,
+      "category": "tools",
+      "added_date": "20261222"
+    },
     {
       "title": "[julianpatrick73/Anime-AI-Image-Video-Generator] Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
@@ -450,56 +500,6 @@
       "score": 45,
       "category": "community",
       "added_date": "20261215"
-    },
-    {
-      "title": "[mikutyan4/P-Accept] Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-      "url": "https://github.com/mikutyan4/P-Accept",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 772 stars · 新建于 2026-12-08 · 语言: Python",
-      "published_at": "2026-12-08T08:20:41Z",
-      "score": 127,
-      "category": "tools",
-      "added_date": "20261214"
-    },
-    {
-      "title": "@dotey: RT @a1pha1nthefog: 看了好多 Astra 6.3 的演示，我觉得 AI 发展越快越暴露出一个问题——就是绝大多数人真的只适合当消费者，因为他们完全没有创造或者创作的能力以及天赋。  ",
-      "url": "https://x.com/dotey/status/2132203280403210446",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @a1pha1nthefog: 看了好多 Astra 6.3 的演示，我觉得 AI 发展越快越暴露出一个问题——就是绝大多数人真的只适合当消费者，因为他们完全没有创造或者创作的能力以及天赋。\n\n怎么会有这么多空洞无趣的案例，要么是复刻了某某，要么是重制了某某。光是 FPS…",
-      "published_at": "Sun Dec 13 19:57:31 +0000 2026",
-      "score": 105,
-      "category": "community",
-      "added_date": "20261214"
-    },
-    {
-      "title": "@dotey: RT @iecbearli: 小道消息：DeepSeek迟迟拿出不新旗舰模型v4.1 Pro，是因为内部正在经历一场激烈的技术路线之争。  老Infra派  VS  新竞赛派  Infra一派，更强调",
-      "url": "https://x.com/dotey/status/2132288108615888907",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "RT @iecbearli: 小道消息：DeepSeek迟迟拿出不新旗舰模型v4.1 Pro，是因为内部正在经历一场激烈的技术路线之争。\n\n老Infra派  VS  新竞赛派\n\nInfra一派，更强调V3和R1时期的数据工程、Infra和规模化训练，希望通过大量高质量数据与算力…",
-      "published_at": "Mon Dec 14 01:34:35 +0000 2026",
-      "score": 101,
-      "category": "community",
-      "added_date": "20261214"
-    },
-    {
-      "title": "[O2eg/prompt-and-agent-engineering] A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 504 stars · 新建于 2026-12-10 · 语言: Python",
-      "published_at": "2026-12-10T21:52:25Z",
-      "score": 100,
-      "category": "tools",
-      "added_date": "20261214"
-    },
-    {
-      "title": "@levelsio: RT @mayukh_panja: berlin gives you the freedom to party in the wildest, most debauched ways known to",
-      "url": "https://x.com/levelsio/status/2132156631190503454",
-      "source": "X - @levelsio (AI builder)",
-      "summary": "RT @mayukh_panja: berlin gives you the freedom to party in the wildest, most debauched ways known to man with near total impunity\n\nberlin h…",
-      "published_at": "Sun Dec 13 16:52:09 +0000 2026",
-      "score": 100,
-      "category": "community",
-      "added_date": "20261214"
     }
   ]
 }
