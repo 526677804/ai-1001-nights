@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-22T12:00:58.260241",
+  "updated_at": "2026-12-23T12:00:51.061708",
   "pearls": [
+    {
+      "title": "[jd-opensource/AnyDive] A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 753 stars · 新建于 2026-12-17 · 语言: JavaScript",
+      "published_at": "2026-12-17T05:47:05Z",
+      "score": 125,
+      "category": "tools",
+      "added_date": "20261223"
+    },
+    {
+      "title": "[PycKamil/skyfall] A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "url": "https://github.com/PycKamil/skyfall",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 732 stars · 新建于 2026-12-19 · 语言: Swift",
+      "published_at": "2026-12-19T22:45:06Z",
+      "score": 123,
+      "category": "tools",
+      "added_date": "20261223"
+    },
+    {
+      "title": "[TestingSpecialist999/Global-AI-API-Gateway-Rankings] 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+      "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 627 stars · 新建于 2026-12-18 · 语言: N/A",
+      "published_at": "2026-12-18T09:07:51Z",
+      "score": 112,
+      "category": "tools",
+      "added_date": "20261223"
+    },
+    {
+      "title": "[challmy/Sharkode] 用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
+      "url": "https://github.com/challmy/Sharkode",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 518 stars · 新建于 2026-12-17 · 语言: Swift",
+      "published_at": "2026-12-17T04:55:58Z",
+      "score": 101,
+      "category": "tools",
+      "added_date": "20261223"
+    },
+    {
+      "title": "[khang99kl/orca] orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+      "url": "https://github.com/khang99kl/orca",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 512 stars · 新建于 2026-12-18 · 语言: Python",
+      "published_at": "2026-12-18T20:06:47Z",
+      "score": 101,
+      "category": "tools",
+      "added_date": "20261223"
+    },
     {
       "title": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "url": "https://mesmer.tools/free-tools/tts-generator",
@@ -448,56 +498,6 @@
       "summary": "RT @AdamSinger: \"taste is the moat\" says 10,000 tech nerds who all dress, act, and think the same, have music, media, dinner reservations s…",
       "published_at": "Tue Dec 15 05:57:11 +0000 2026",
       "score": 100,
-      "category": "community",
-      "added_date": "20261215"
-    },
-    {
-      "title": "@dotey: Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活  Google 12 月 14 日发布新版 Ge",
-      "url": "https://x.com/dotey/status/2132541837277598174",
-      "source": "X - @dotey (中文 AI 造物聚合)",
-      "summary": "Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活\n\nGoogle 12 月 14 日发布新版 Gemini agent。Gemini 左侧菜单多了一个“Agent”标签，点进去是一条一直接着聊的长对话：随口问的问题、正在推进的计划、交给它在后台跑的差事，都在这一条对话里。\n\n它每天早上会发一份当天",
-      "published_at": "Mon Dec 14 18:22:49 +0000 2026",
-      "score": 87,
-      "category": "community",
-      "added_date": "20261215"
-    },
-    {
-      "title": "@xiaohu: 我自己开发的打电话控制电脑 运行了三周了  今天被 OpenAI 的Skydive覆盖了🤣 https://t.co/FUr2UC9Ffy",
-      "url": "https://x.com/xiaohu/status/2132702479196541257",
-      "source": "X - @xiaohu (中文 AI 造物聚合)",
-      "summary": "我自己开发的打电话控制电脑\n运行了三周了\n\n今天被 OpenAI 的Skydive覆盖了🤣 https://t.co/FUr2UC9Ffy",
-      "published_at": "Tue Dec 15 05:01:09 +0000 2026",
-      "score": 86,
-      "category": "community",
-      "added_date": "20261215"
-    },
-    {
-      "title": "sky dive 想让人落泪。 这个行业很多事都本该如此，不管是顺着「人机交互」还是「智能演进」方向，它都本该如此发展，因此一年前两年前甚至三年前就能线性预测出...",
-      "url": "https://m.okjike.com/originalPosts/6b20e9dc346b59f6703ef6b0",
-      "source": "即刻·AI探索站",
-      "summary": "sky dive 想让人落泪。这个行业很多事都本该如此，不管是顺着「人机交互」还是「智能演进」方向，它都本该如此发展，因此一年前两年前甚至三年前就能线性预测出会有这么一天。但是，真有人把它做出来的这一刻，还是在不停感慨。今年上半年做 invoko 的时候，我们的 parttime 设计师说，你的理念我听过，一个边听边干边回应的产品，你应该全面研究一个叫 sky 的产品，被 Openai 收了，但是这个公司从产品到营销都是 0.5 乔布斯级别。再次听到 sky 就是今天了。这种「逻辑上一定对」的行",
-      "published_at": "Tue, 15 Dec 2026 07:18:52 GMT",
-      "score": 45,
-      "category": "community",
-      "added_date": "20261215"
-    },
-    {
-      "title": "小宇宙银河计划第二期开启，商业科技赛道的关注点转到「年度 AI 使用心得」。 播客里一线研究员和创业者有非常多前沿探讨，这次借扶持计划良机，在这个年末听听...",
-      "url": "https://m.okjike.com/originalPosts/6b20d4a95001870246ba7d12",
-      "source": "即刻·AI探索站",
-      "summary": "小宇宙银河计划第二期开启，商业科技赛道的关注点转到「年度 AI 使用心得」。播客里一线研究员和创业者有非常多前沿探讨，这次借扶持计划良机，在这个年末听听各行各业的你们到底怎么用 AI。欢迎发布作品参赛 https://h5.xiaoyuzhoufm.com/xyz-activity/yinhejihua",
-      "published_at": "Tue, 15 Dec 2026 05:48:25 GMT",
-      "score": 45,
-      "category": "community",
-      "added_date": "20261215"
-    },
-    {
-      "title": "豆姐感觉是去了趟韩国，看来美和帅还是刚需😏",
-      "url": "https://m.okjike.com/originalPosts/6b20b5eddad3a5d399f9568c",
-      "source": "即刻·AI探索站",
-      "summary": "豆姐感觉是去了趟韩国，看来美和帅还是刚需😏",
-      "published_at": "Tue, 15 Dec 2026 03:37:17 GMT",
-      "score": 45,
       "category": "community",
       "added_date": "20261215"
     }
