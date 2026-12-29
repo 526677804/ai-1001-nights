@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-28T11:59:52.567900",
+  "updated_at": "2026-12-29T12:00:50.512414",
   "pearls": [
+    {
+      "title": "[andrew-babo/gflow4ai] GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 1078 stars · 新建于 2026-12-29 · 语言: TypeScript",
+      "published_at": "2026-12-29T09:47:29Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261229"
+    },
+    {
+      "title": "[AliSharjeell/BUADive] Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 795 stars · 新建于 2026-12-25 · 语言: Rust",
+      "published_at": "2026-12-25T15:26:17Z",
+      "score": 129,
+      "category": "tools",
+      "added_date": "20261229"
+    },
+    {
+      "title": "Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "source": "Show HN",
+      "summary": "👍 124 points · 💬 34 comments · 讨论: https://news.ycombinator.com/item?id=51094636",
+      "published_at": "2026-12-28T21:28:47Z",
+      "score": 124,
+      "category": "tools",
+      "added_date": "20261229"
+    },
+    {
+      "title": "[sherwinvishesh/bungee] The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 699 stars · 新建于 2026-12-23 · 语言: TypeScript",
+      "published_at": "2026-12-23T04:07:08Z",
+      "score": 119,
+      "category": "tools",
+      "added_date": "20261229"
+    },
+    {
+      "title": "[hawerjamon/gpt-pojia] GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 584 stars · 新建于 2026-12-23 · 语言: Python",
+      "published_at": "2026-12-23T22:16:27Z",
+      "score": 108,
+      "category": "tools",
+      "added_date": "20261229"
+    },
     {
       "title": "[AgentlyLabs/OpenFactory] The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
@@ -450,56 +500,6 @@
       "score": 80,
       "category": "community",
       "added_date": "20261220"
-    },
-    {
-      "title": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "source": "Show HN",
-      "summary": "👍 318 points · 💬 100 comments · 讨论: https://news.ycombinator.com/item?id=50956530",
-      "published_at": "2026-12-18T19:57:18Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261219"
-    },
-    {
-      "title": "[stefaniaeth2/uncensored-ai-photo-video-generator] Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1277 stars · 新建于 2026-12-18 · 语言: N/A",
-      "published_at": "2026-12-18T16:12:00Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261219"
-    },
-    {
-      "title": "[IA-pour-adultes/ai-best-video-tool] Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 997 stars · 新建于 2026-12-14 · 语言: N/A",
-      "published_at": "2026-12-14T07:54:36Z",
-      "score": 149,
-      "category": "tools",
-      "added_date": "20261219"
-    },
-    {
-      "title": "[huizhi-ai/AI-IAM] Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 809 stars · 新建于 2026-12-16 · 语言: Java",
-      "published_at": "2026-12-16T08:59:17Z",
-      "score": 130,
-      "category": "tools",
-      "added_date": "20261219"
-    },
-    {
-      "title": "[xuliang2024/lowb] AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "url": "https://github.com/xuliang2024/lowb",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 670 stars · 新建于 2026-12-16 · 语言: TypeScript",
-      "published_at": "2026-12-16T14:46:24Z",
-      "score": 117,
-      "category": "tools",
-      "added_date": "20261219"
     }
   ]
 }
