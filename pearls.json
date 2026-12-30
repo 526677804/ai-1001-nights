@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-29T12:00:50.512414",
+  "updated_at": "2026-12-30T12:00:56.282396",
   "pearls": [
+    {
+      "title": "Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "source": "Show HN",
+      "summary": "👍 201 points · 💬 94 comments · 讨论: https://news.ycombinator.com/item?id=51104864",
+      "published_at": "2026-12-29T15:16:26Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261230"
+    },
+    {
+      "title": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "source": "Show HN",
+      "summary": "👍 232 points · 💬 80 comments · 讨论: https://news.ycombinator.com/item?id=51104266",
+      "published_at": "2026-12-29T14:34:56Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261230"
+    },
+    {
+      "title": "[paipiange2/easygame] 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+      "url": "https://github.com/paipiange2/easygame",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 512 stars · 新建于 2026-12-26 · 语言: JavaScript",
+      "published_at": "2026-12-26T06:02:46Z",
+      "score": 101,
+      "category": "tools",
+      "added_date": "20261230"
+    },
+    {
+      "title": "[lukaizj/prompt-gallery] 27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊",
+      "url": "https://github.com/lukaizj/prompt-gallery",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 504 stars · 新建于 2026-12-24 · 语言: JavaScript",
+      "published_at": "2026-12-24T03:18:41Z",
+      "score": 100,
+      "category": "tools",
+      "added_date": "20261230"
+    },
+    {
+      "title": "[wellmade-play/deepseek-jailbreak-proxy]  Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+      "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 450 stars · 新建于 2026-12-25 · 语言: Python",
+      "published_at": "2026-12-25T09:04:29Z",
+      "score": 95,
+      "category": "tools",
+      "added_date": "20261230"
+    },
     {
       "title": "[andrew-babo/gflow4ai] GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "url": "https://github.com/andrew-babo/gflow4ai",
@@ -450,56 +500,6 @@
       "score": 150,
       "category": "tools",
       "added_date": "20261221"
-    },
-    {
-      "title": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "source": "Show HN",
-      "summary": "👍 105 points · 💬 31 comments · 讨论: https://news.ycombinator.com/item?id=50972864",
-      "published_at": "2026-12-20T02:43:03Z",
-      "score": 105,
-      "category": "tools",
-      "added_date": "20261220"
-    },
-    {
-      "title": "@minchoi: RT by @minchoi: ChatGPT answers are turning into live mini-apps built on the spot, and OpenAI just r",
-      "url": "https://x.com/minchoi/status/2134318362029076873",
-      "source": "X - @minchoi (AI demo 聚合)",
-      "summary": "ChatGPT answers are turning into live mini-apps built on the spot, and OpenAI just revealed how it built, red-teamed, and optimized the whole stack with AI.\n\nIt's called \"Intelligent UI,\" and it's one",
-      "published_at": "Sat, 19 Dec 2026 16:02:05 GMT",
-      "score": 80,
-      "category": "community",
-      "added_date": "20261220"
-    },
-    {
-      "title": "@minchoi: RT by @minchoi: Point your phone at the problem and ChatGPT talks you through it while it watches. 👀",
-      "url": "https://x.com/minchoi/status/2134144407817314610",
-      "source": "X - @minchoi (AI demo 聚合)",
-      "summary": "Point your phone at the problem and ChatGPT talks you through it while it watches. 👀\n\nOpenAI just rolled out GPT-Live-1.2, a full-duplex model that listens, speaks, and sees all at the same time.\n\nIn ",
-      "published_at": "Sat, 19 Dec 2026 04:30:51 GMT",
-      "score": 80,
-      "category": "community",
-      "added_date": "20261220"
-    },
-    {
-      "title": "@_akhaliq: RT by @_akhaliq: Meta just released GSLM2 on Hugging Face A multi-stream spoken language model that ",
-      "url": "https://x.com/HuggingPapers/status/2134288684186755463",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "Meta just released GSLM2 on Hugging Face\n\nA multi-stream spoken language model that learns linguistic structure directly from speech, narrowing the gap to text-based LMs.",
-      "published_at": "Sat, 19 Dec 2026 14:04:10 GMT",
-      "score": 80,
-      "category": "community",
-      "added_date": "20261220"
-    },
-    {
-      "title": "@_akhaliq: RT by @_akhaliq: Can AI agents take raw footage and a brief, and deliver a finished cut? We tested 1",
-      "url": "https://x.com/EinsiaAI/status/2134295186049990940",
-      "source": "X - @_akhaliq (AI demo 聚合)",
-      "summary": "Can AI agents take raw footage and a brief, and deliver a finished cut?\n\nWe tested 13 frontier agents on 225 real editing tasks. Manus 2.0 ranks #1 at 56.82. None reaches 60/100.\n\nIntroducing Frontier",
-      "published_at": "Sat, 19 Dec 2026 14:30:00 GMT",
-      "score": 80,
-      "category": "community",
-      "added_date": "20261220"
     }
   ]
 }
