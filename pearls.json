@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-30T12:00:56.282396",
+  "updated_at": "2026-12-31T12:02:20.745732",
   "pearls": [
+    {
+      "title": "[colombo-77/Trapman] Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 1104 stars · 新建于 2026-12-28 · 语言: JavaScript",
+      "published_at": "2026-12-28T20:59:58Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20261231"
+    },
+    {
+      "title": "[anomalyco/bleed] A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "url": "https://github.com/anomalyco/bleed",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 503 stars · 新建于 2026-12-29 · 语言: N/A",
+      "published_at": "2026-12-29T14:47:44Z",
+      "score": 100,
+      "category": "tools",
+      "added_date": "20261231"
+    },
+    {
+      "title": "[abedelez/assemblium] A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
+      "url": "https://github.com/abedelez/assemblium",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 462 stars · 新建于 2026-12-27 · 语言: Assembly",
+      "published_at": "2026-12-27T20:51:02Z",
+      "score": 96,
+      "category": "tools",
+      "added_date": "20261231"
+    },
+    {
+      "title": "[alesha-pro/Tundra] Ampere-first LLM inference engine.",
+      "url": "https://github.com/alesha-pro/Tundra",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 460 stars · 新建于 2026-12-26 · 语言: C++",
+      "published_at": "2026-12-26T08:00:49Z",
+      "score": 96,
+      "category": "tools",
+      "added_date": "20261231"
+    },
+    {
+      "title": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "source": "Show HN",
+      "summary": "👍 67 points · 💬 31 comments · 讨论: https://news.ycombinator.com/item?id=51122864",
+      "published_at": "2026-12-30T19:16:35Z",
+      "score": 67,
+      "category": "tools",
+      "added_date": "20261231"
+    },
     {
       "title": "Windows 3.1 ported to WebAssembly, no emulator or VM",
       "url": "https://john-leitch.github.io/win31.html",
@@ -450,56 +500,6 @@
       "score": 65,
       "category": "tools",
       "added_date": "20261222"
-    },
-    {
-      "title": "[julianpatrick73/Anime-AI-Image-Video-Generator] Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1723 stars · 新建于 2026-12-17 · 语言: Python",
-      "published_at": "2026-12-17T18:51:24Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261221"
-    },
-    {
-      "title": "[kesnsandi/Uncensored-AI-Image-Video-Generator] Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1581 stars · 新建于 2026-12-15 · 语言: N/A",
-      "published_at": "2026-12-15T16:38:48Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261221"
-    },
-    {
-      "title": "[jasersandi/AI-Girlfriend-Photo-Video-Generator] AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-      "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1536 stars · 新建于 2026-12-15 · 语言: N/A",
-      "published_at": "2026-12-15T16:19:47Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261221"
-    },
-    {
-      "title": "[arkanapatrick/AI-Waifu-Generator] AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1438 stars · 新建于 2026-12-17 · 语言: Python",
-      "published_at": "2026-12-17T18:14:39Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261221"
-    },
-    {
-      "title": "[erlansandi76/AI-Futa-Manhwa-Generator] Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 1438 stars · 新建于 2026-12-17 · 语言: Python",
-      "published_at": "2026-12-17T18:20:29Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261221"
     }
   ]
 }
