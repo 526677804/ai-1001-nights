@@ -1,6 +1,56 @@
 {
-  "updated_at": "2027-01-01T12:02:12.497330",
+  "updated_at": "2027-01-02T12:01:21.716731",
   "pearls": [
+    {
+      "title": "OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "source": "Show HN",
+      "summary": "👍 253 points · 💬 106 comments · 讨论: https://news.ycombinator.com/item?id=51146566",
+      "published_at": "2027-01-01T13:29:19Z",
+      "score": 150,
+      "category": "tools",
+      "added_date": "20270102"
+    },
+    {
+      "title": "Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "source": "Show HN",
+      "summary": "👍 115 points · 💬 35 comments · 讨论: https://news.ycombinator.com/item?id=51145206",
+      "published_at": "2027-01-01T10:46:35Z",
+      "score": 115,
+      "category": "tools",
+      "added_date": "20270102"
+    },
+    {
+      "title": "[tuzuminami/symplect3d] CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.",
+      "url": "https://github.com/tuzuminami/symplect3d",
+      "source": "GitHub 新项目",
+      "summary": "⭐ 519 stars · 新建于 2026-12-27 · 语言: Rust",
+      "published_at": "2026-12-27T01:39:36Z",
+      "score": 101,
+      "category": "tools",
+      "added_date": "20270102"
+    },
+    {
+      "title": "[论文] MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "source": "HuggingFace Daily Papers",
+      "summary": "👍 49 · While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be a",
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "score": 70,
+      "category": "research",
+      "added_date": "20270102"
+    },
+    {
+      "title": "[论文] ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "source": "HuggingFace Daily Papers",
+      "summary": "👍 42 · Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail close",
+      "published_at": "2026-12-29T19:00:00.000Z",
+      "score": 70,
+      "category": "research",
+      "added_date": "20270102"
+    },
     {
       "title": "[destacalestari56/wan-motion-review] Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
       "url": "https://github.com/destacalestari56/wan-motion-review",
@@ -107,16 +157,6 @@
       "source": "Show HN",
       "summary": "👍 201 points · 💬 94 comments · 讨论: https://news.ycombinator.com/item?id=51104864",
       "published_at": "2026-12-29T15:16:26Z",
-      "score": 150,
-      "category": "tools",
-      "added_date": "20261230"
-    },
-    {
-      "title": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
-      "source": "Show HN",
-      "summary": "👍 232 points · 💬 80 comments · 讨论: https://news.ycombinator.com/item?id=51104266",
-      "published_at": "2026-12-29T14:34:56Z",
       "score": 150,
       "category": "tools",
       "added_date": "20261230"
@@ -458,46 +498,6 @@
       "summary": "⭐ 753 stars · 新建于 2026-12-17 · 语言: JavaScript",
       "published_at": "2026-12-17T05:47:05Z",
       "score": 125,
-      "category": "tools",
-      "added_date": "20261223"
-    },
-    {
-      "title": "[PycKamil/skyfall] A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "url": "https://github.com/PycKamil/skyfall",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 732 stars · 新建于 2026-12-19 · 语言: Swift",
-      "published_at": "2026-12-19T22:45:06Z",
-      "score": 123,
-      "category": "tools",
-      "added_date": "20261223"
-    },
-    {
-      "title": "[TestingSpecialist999/Global-AI-API-Gateway-Rankings] 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
-      "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 627 stars · 新建于 2026-12-18 · 语言: N/A",
-      "published_at": "2026-12-18T09:07:51Z",
-      "score": 112,
-      "category": "tools",
-      "added_date": "20261223"
-    },
-    {
-      "title": "[challmy/Sharkode] 用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
-      "url": "https://github.com/challmy/Sharkode",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 518 stars · 新建于 2026-12-17 · 语言: Swift",
-      "published_at": "2026-12-17T04:55:58Z",
-      "score": 101,
-      "category": "tools",
-      "added_date": "20261223"
-    },
-    {
-      "title": "[khang99kl/orca] orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
-      "url": "https://github.com/khang99kl/orca",
-      "source": "GitHub 新项目",
-      "summary": "⭐ 512 stars · 新建于 2026-12-18 · 语言: Python",
-      "published_at": "2026-12-18T20:06:47Z",
-      "score": 101,
       "category": "tools",
       "added_date": "20261223"
     }
